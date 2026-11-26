@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How assistive technology works · Free Screen Reader and Dictation Guide</title>
+<meta name="description" content="You do not need to understand the internals to use these tools. A little context helps you troubleshoot, choose the right feature, and judge privacy claims.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0f6b62">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">Aa</span>
+      <span class="brand-text"><strong>Free accessibility guide</strong><span>Screen readers &middot; dictation &middot; captions</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar">Chapters</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Chapters">
+    <label class="search-label" for="chapter-search">Filter chapters</label>
+    <input id="chapter-search" class="chapter-search" type="search" placeholder="Try &ldquo;captions&rdquo; or &ldquo;Windows&rdquo;" autocomplete="off">
+    <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+    <ol class="chapter-list">
+<li><a class="chapter-link" href="00-start-here.html"><span class="chapter-number">01</span><span>Start here</span></a></li>
+<li><a class="chapter-link" href="01-how-assistive-tech-works.html" aria-current="page"><span class="chapter-number">02</span><span>How it works</span></a></li>
+<li><a class="chapter-link" href="02-windows.html"><span class="chapter-number">03</span><span>Windows</span></a></li>
+<li><a class="chapter-link" href="03-macos.html"><span class="chapter-number">04</span><span>macOS</span></a></li>
+<li><a class="chapter-link" href="04-linux.html"><span class="chapter-number">05</span><span>Linux</span></a></li>
+<li><a class="chapter-link" href="05-ios.html"><span class="chapter-number">06</span><span>iPhone and iPad</span></a></li>
+<li><a class="chapter-link" href="06-android.html"><span class="chapter-number">07</span><span>Android</span></a></li>
+<li><a class="chapter-link" href="07-dictation-playbook.html"><span class="chapter-number">08</span><span>Dictation playbook</span></a></li>
+<li><a class="chapter-link" href="08-live-captions-playbook.html"><span class="chapter-number">09</span><span>Captions playbook</span></a></li>
+<li><a class="chapter-link" href="09-setup-checklists.html"><span class="chapter-number">10</span><span>Setup checklists</span></a></li>
+<li><a class="chapter-link" href="10-troubleshooting.html"><span class="chapter-number">11</span><span>Troubleshooting</span></a></li>
+<li><a class="chapter-link" href="11-privacy-and-safety.html"><span class="chapter-number">12</span><span>Privacy and safety</span></a></li>
+<li><a class="chapter-link" href="12-official-links.html"><span class="chapter-number">13</span><span>Official links</span></a></li>
+<li><a class="chapter-link" href="13-glossary.html"><span class="chapter-number">14</span><span>Glossary</span></a></li>
+    </ol>
+    <p class="sidebar-note"><a href="index.html">Guide home</a> &middot; <a href="09-setup-checklists.html">Checklists</a></p>
+  </nav>
+  <main id="main" class="content">
+<article class="prose">
+<p class="page-kicker">Chapter 02 &middot; Foundations</p>
+<h1 id="how-assistive-technology-works">How assistive technology works</h1>
+<p>You do not need to understand the internals to use these tools. A little context helps you troubleshoot, choose the right feature, and judge privacy claims.</p>
+<h2 id="output-and-input">Output and input</h2>
+<p>Accessibility tools mostly fall into two directions:</p>
+<ul>
+<li><strong>Output</strong> tools help you receive information: screen readers, braille displays, captions, magnifiers, and text-to-speech.
+</li>
+<li><strong>Input</strong> tools help you produce or control: dictation, voice control, switch access, on-screen keyboards, and eye tracking.
+</li>
+</ul>
+<p>A screen reader is output. Dictation is input. Live captions are output. Voice control is input. Some features combine both, such as a screen reader that also accepts voice commands.</p>
+<h2 id="what-a-screen-reader-actually-does">What a screen reader actually does</h2>
+<p>A screen reader asks the operating system what is on screen, then speaks it. It does not take a picture of the pixels and read them like a person would. It uses the accessibility information that apps expose: the name of a button, its role, its state, the selected item, the page heading, and so on.</p>
+<p>This is why a screen reader can be brilliant in one app and useless in another. If an app draws custom controls and never exposes their names, the screen reader has little to work with. Modern screen readers can use image recognition or screen recognition to guess, but guesses are not a substitute for good labels.</p>
+<p>A screen reader also changes how you navigate:</p>
+<ul>
+<li><strong>Focus</strong> is the item that will receive your next action. A screen reader follows focus and announces it.
+</li>
+<li><strong>Browse mode</strong> or <strong>scan mode</strong> lets you move through a document or web page by headings, links, and text rather than by tabbing through controls.
+</li>
+<li><strong>The rotor</strong> on Apple devices is a menu you open with a two-finger twist, then use to change navigation by heading, link, word, or character.
+</li>
+<li><strong>Flat review</strong> on Orca lets you explore a window spatially, as if you were moving a cursor over the screen.
+</li>
+<li><strong>Braille</strong> output mirrors speech and can be faster and quieter for some users.
+</li>
+</ul>
+<h2 id="what-dictation-actually-does">What dictation actually does</h2>
+<p>Dictation records your voice, converts it to text with automatic speech recognition (ASR), and inserts the result into the focused text field. The conversion may happen on your device or on a vendor's servers.</p>
+<p>Three things follow from that:</p>
+<ol>
+<li><strong>The microphone matters more than the software.</strong> A headset microphone in a quiet room usually beats a laptop microphone across the room.
+</li>
+<li><strong>Punctuation is a separate skill.</strong> Many systems add it automatically; others need spoken commands such as "period" or "new line."
+</li>
+<li><strong>Editing is still your job.</strong> Speech recognition is confident even when it is wrong. Read the result before sending.
+</li>
+</ol>
+<p>Dictation is not the same as voice control. Dictation types words. Voice control interprets commands such as "open Mail" or "click Save." Some tools, such as Windows Voice access and Apple Voice Control, do both.</p>
+<h2 id="what-live-captions-actually-do">What live captions actually do</h2>
+<p>Live captions run speech recognition continuously and display a rolling transcript. They are useful for videos without subtitles, calls, classes, and in-person conversations. They differ from:</p>
+<ul>
+<li><strong>Subtitles:</strong> usually prepared in advance and timed to a video.
+</li>
+<li><strong>Closed captions:</strong> prepared captions that can be turned on or off, often including sound descriptions.
+</li>
+<li><strong>Transcripts:</strong> a saved text record, not necessarily live.
+</li>
+<li><strong>Live Transcribe:</strong> a Google app focused on in-person conversation, with sound labels and a saved transcript.
+</li>
+</ul>
+<p>Captions are generated by a model. They lag slightly, mishear names, and struggle with overlapping speakers. On-device processing reduces privacy risk but does not guarantee accuracy. Cloud processing may improve language coverage but sends audio off your device.</p>
+<h2 id="the-accessibility-tree-in-plain-english">The accessibility tree, in plain English</h2>
+<p>Operating systems maintain a structured description of the interface. Each control has properties: name, role, value, state, and actions. This is the accessibility tree. Screen readers, voice control, and automation tools use it.</p>
+<p>When a developer writes a proper button, the tree says "Save, button." When a developer draws a picture of a button and attaches a click handler, the tree may say nothing. That is why accessibility is partly a design problem, not only a user setting.</p>
+<p>You can often improve your own experience by:</p>
+<ul>
+<li>Using apps that respect system accessibility settings.
+</li>
+<li>Preferring standard controls over custom-drawn ones.
+</li>
+<li>Reporting inaccessible apps to the developer, with the app version and the exact problem.
+</li>
+<li>Using built-in reader modes and browser accessibility features as workarounds.
+</li>
+</ul>
+<h2 id="local-versus-cloud-processing">Local versus cloud processing</h2>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Processing</th>
+<th scope="col" class="align-left">Advantages</th>
+<th scope="col" class="align-left">Trade-offs</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">On-device</td>
+<td class="align-left">Works offline, lower latency, audio may never leave the device</td>
+<td class="align-left">Larger download, device performance cost, fewer languages or features</td>
+</tr>
+<tr>
+<td class="align-left">Cloud</td>
+<td class="align-left">Often broader language support and stronger models</td>
+<td class="align-left">Requires network, audio or text may leave the device, latency varies</td>
+</tr>
+<tr>
+<td class="align-left">Hybrid</td>
+<td class="align-left">Uses local when possible and cloud for some features</td>
+<td class="align-left">Behavior can be hard to predict; read the settings carefully</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Vendors change these details. A feature advertised as on-device may use the cloud for a specific optional feature, such as translation or "fix it" suggestions. Check the current documentation and the app's privacy settings.</p>
+<h2 id="permissions-you-will-meet">Permissions you will meet</h2>
+<ul>
+<li><strong>Microphone:</strong> required for dictation and captions. Grant it only to tools you intend to use.
+</li>
+<li><strong>Speech recognition:</strong> on Apple devices, this is a separate permission from the microphone.
+</li>
+<li><strong>Accessibility service:</strong> on Android, TalkBack, Voice Access, and switch access need special access. Treat this like handing the keys to your phone.
+</li>
+<li><strong>Screen recording or screen capture:</strong> some captioning and automation tools need it. Prefer built-in tools that do not.
+</li>
+<li><strong>Input monitoring:</strong> dictation tools on macOS may need it to type into other apps.
+</li>
+<li><strong>Notifications:</strong> useful for sound alerts and status, but not required for core reading.
+</li>
+</ul>
+<p>If an app asks for more access than its job requires, stop and check the official documentation.</p>
+<h2 id="keyboard-first-habits">Keyboard-first habits</h2>
+<p>Even if you use touch or voice, a few keyboard habits make everything easier:</p>
+<ul>
+<li><strong>Tab</strong> moves focus forward; <strong>Shift+Tab</strong> moves back.
+</li>
+<li><strong>Enter</strong> or <strong>Space</strong> activates the focused control.
+</li>
+<li><strong>Escape</strong> closes menus and cancels modes.
+</li>
+<li><strong>Arrow keys</strong> move within lists, menus, and text.
+</li>
+<li><strong>Alt</strong> or <strong>Option</strong> menus expose commands you may not see.
+</li>
+<li><strong>Ctrl+F</strong> or <strong>Cmd+F</strong> finds text on a page.
+</li>
+<li><strong>F6</strong> often moves between panes in desktop apps.
+</li>
+</ul>
+<p>Screen readers add a modifier key so their commands do not conflict with app shortcuts. Learn the modifier first. Everything else builds on it.</p>
+<h2 id="braille-and-refreshable-displays">Braille and refreshable displays</h2>
+<p>A refreshable braille display shows one line of text at a time using raised pins. It connects by USB or Bluetooth and works alongside or instead of speech. Screen readers support braille input and output, and some let you route the cursor with display keys.</p>
+<p>Braille is not a fallback for people who "cannot hear." It is a first-choice reading medium for many deafblind users and for anyone who wants quiet, precise access to text, code, or punctuation. If you support braille users, do not assume speech is enough.</p>
+<h2 id="captions-are-not-a-substitute-for-accessibility">Captions are not a substitute for accessibility</h2>
+<p>A captioned video is not automatically accessible to a screen reader, and a screen-reader-friendly page is not automatically captioned. Good accessibility usually combines:</p>
+<ul>
+<li>Semantic structure: headings, lists, labels, landmarks.
+</li>
+<li>Keyboard access to every action.
+</li>
+<li>Text alternatives for images and media.
+</li>
+<li>Captions and transcripts for audio.
+</li>
+<li>Enough contrast, size, and spacing.
+</li>
+<li>Clear error messages and status updates.
+</li>
+</ul>
+<p>This manual focuses on the user-facing tools. If you publish content, the <a href="12-official-links.html">official links</a> include standards resources from the W3C.</p>
+<h2 id="a-useful-mental-model">A useful mental model</h2>
+<p>Think of accessibility as a chain:</p>
+<p><strong>Your goal → the right tool → the right permission → the right input device → the right output → a format you can verify.</strong></p>
+<p>Most failures are a broken link in that chain, not a broken person. If dictation is inserting nothing, the chain may be broken at the microphone permission. If a screen reader is silent on one app, the chain may be broken at the app's accessibility tree. If captions are missing, the language pack may not be downloaded.</p>
+<p>Troubleshoot one link at a time. That is the whole method.</p>
+<h2 id="check-your-understanding">Check your understanding</h2>
+<ul class="task-list">
+<li class="task-item"><input class="task-check" type="checkbox" id="01-how-assistive-tech-works-task-0" data-key="01-how-assistive-tech-works-task-0"><label for="01-how-assistive-tech-works-task-0">I can explain the difference between a screen reader, dictation, and captions.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="01-how-assistive-tech-works-task-1" data-key="01-how-assistive-tech-works-task-1"><label for="01-how-assistive-tech-works-task-1">I know whether my main tool processes speech on-device or in the cloud.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="01-how-assistive-tech-works-task-2" data-key="01-how-assistive-tech-works-task-2"><label for="01-how-assistive-tech-works-task-2">I know where to grant or revoke microphone permission on my device.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="01-how-assistive-tech-works-task-3" data-key="01-how-assistive-tech-works-task-3"><label for="01-how-assistive-tech-works-task-3">I know the modifier key for my screen reader.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="01-how-assistive-tech-works-task-4" data-key="01-how-assistive-tech-works-task-4"><label for="01-how-assistive-tech-works-task-4">I have a quiet place and a microphone I can test.</label>
+</li>
+</ul>
+<p>Next: <a href="02-windows.html">Windows</a>, <a href="03-macos.html">macOS</a>, <a href="04-linux.html">Linux</a>, <a href="05-ios.html">iOS and iPadOS</a>, or <a href="06-android.html">Android</a>.</p>
+<nav class="page-nav" aria-label="Chapter navigation">
+<a class="page-nav-link page-nav-prev" href="00-start-here.html"><span>Previous chapter</span><strong>Start here</strong></a>
+<a class="page-nav-link page-nav-next" href="02-windows.html"><span>Next chapter</span><strong>Windows</strong></a>
+</nav>
+<p class="print-row"><button type="button" class="print-button" data-print>Print this page</button></p>
+</article>
+  </main>
+<aside class="toc" aria-label="On this page">
+<p class="toc-title">On this page</p>
+<ol class="toc-list">
+<li class="toc-h2"><a href="#output-and-input">Output and input</a></li>
+<li class="toc-h2"><a href="#what-a-screen-reader-actually-does">What a screen reader actually does</a></li>
+<li class="toc-h2"><a href="#what-dictation-actually-does">What dictation actually does</a></li>
+<li class="toc-h2"><a href="#what-live-captions-actually-do">What live captions actually do</a></li>
+<li class="toc-h2"><a href="#the-accessibility-tree-in-plain-english">The accessibility tree, in plain English</a></li>
+<li class="toc-h2"><a href="#local-versus-cloud-processing">Local versus cloud processing</a></li>
+<li class="toc-h2"><a href="#permissions-you-will-meet">Permissions you will meet</a></li>
+<li class="toc-h2"><a href="#keyboard-first-habits">Keyboard-first habits</a></li>
+<li class="toc-h2"><a href="#braille-and-refreshable-displays">Braille and refreshable displays</a></li>
+<li class="toc-h2"><a href="#captions-are-not-a-substitute-for-accessibility">Captions are not a substitute for accessibility</a></li>
+<li class="toc-h2"><a href="#a-useful-mental-model">A useful mental model</a></li>
+<li class="toc-h2"><a href="#check-your-understanding">Check your understanding</a></li>
+</ol>
+<p class="toc-top"><a href="#main">Back to top</a></p>
+</aside>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Free Screen Reader and Dictation Guide</strong> &middot; A free, open educational guide. No trackers, no analytics, no external fonts.</p>
+    <p><a href="index.html">Home</a> &middot; <a href="12-official-links.html">Official links</a> &middot; <a href="11-privacy-and-safety.html">Privacy</a> &middot; <a href="13-glossary.html">Glossary</a></p>
+    <p class="credit">Created by Asdale Dynamics, LLC. Licensed under the MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>

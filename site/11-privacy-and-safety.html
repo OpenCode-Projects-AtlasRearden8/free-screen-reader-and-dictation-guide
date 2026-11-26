@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy and safety · Free Screen Reader and Dictation Guide</title>
+<meta name="description" content="Accessibility tools often need your microphone, your screen, or both. That is a lot of trust. This chapter explains the questions to ask, the settings to...">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0f6b62">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">Aa</span>
+      <span class="brand-text"><strong>Free accessibility guide</strong><span>Screen readers &middot; dictation &middot; captions</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar">Chapters</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Chapters">
+    <label class="search-label" for="chapter-search">Filter chapters</label>
+    <input id="chapter-search" class="chapter-search" type="search" placeholder="Try &ldquo;captions&rdquo; or &ldquo;Windows&rdquo;" autocomplete="off">
+    <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+    <ol class="chapter-list">
+<li><a class="chapter-link" href="00-start-here.html"><span class="chapter-number">01</span><span>Start here</span></a></li>
+<li><a class="chapter-link" href="01-how-assistive-tech-works.html"><span class="chapter-number">02</span><span>How it works</span></a></li>
+<li><a class="chapter-link" href="02-windows.html"><span class="chapter-number">03</span><span>Windows</span></a></li>
+<li><a class="chapter-link" href="03-macos.html"><span class="chapter-number">04</span><span>macOS</span></a></li>
+<li><a class="chapter-link" href="04-linux.html"><span class="chapter-number">05</span><span>Linux</span></a></li>
+<li><a class="chapter-link" href="05-ios.html"><span class="chapter-number">06</span><span>iPhone and iPad</span></a></li>
+<li><a class="chapter-link" href="06-android.html"><span class="chapter-number">07</span><span>Android</span></a></li>
+<li><a class="chapter-link" href="07-dictation-playbook.html"><span class="chapter-number">08</span><span>Dictation playbook</span></a></li>
+<li><a class="chapter-link" href="08-live-captions-playbook.html"><span class="chapter-number">09</span><span>Captions playbook</span></a></li>
+<li><a class="chapter-link" href="09-setup-checklists.html"><span class="chapter-number">10</span><span>Setup checklists</span></a></li>
+<li><a class="chapter-link" href="10-troubleshooting.html"><span class="chapter-number">11</span><span>Troubleshooting</span></a></li>
+<li><a class="chapter-link" href="11-privacy-and-safety.html" aria-current="page"><span class="chapter-number">12</span><span>Privacy and safety</span></a></li>
+<li><a class="chapter-link" href="12-official-links.html"><span class="chapter-number">13</span><span>Official links</span></a></li>
+<li><a class="chapter-link" href="13-glossary.html"><span class="chapter-number">14</span><span>Glossary</span></a></li>
+    </ol>
+    <p class="sidebar-note"><a href="index.html">Guide home</a> &middot; <a href="09-setup-checklists.html">Checklists</a></p>
+  </nav>
+  <main id="main" class="content">
+<article class="prose">
+<p class="page-kicker">Chapter 12 &middot; Support</p>
+<h1 id="privacy-and-safety">Privacy and safety</h1>
+<p>Accessibility tools often need your microphone, your screen, or both. That is a lot of trust. This chapter explains the questions to ask, the settings to check, and the situations where you should slow down.</p>
+<p>This is general education, not legal, medical, or compliance advice. Rules vary by country, employer, and industry.</p>
+<h2 id="the-central-question-where-does-the-audio-go">The central question: where does the audio go?</h2>
+<p>Ask three questions about any dictation or caption tool:</p>
+<ol>
+<li><strong>Is audio processed on the device or sent to a server?</strong>
+</li>
+<li><strong>Is audio stored, and for how long?</strong>
+</li>
+<li><strong>Is a transcript stored, and who can access it?</strong>
+</li>
+</ol>
+<p>The answers can differ within one product. A tool may process basic dictation on-device but send audio to the cloud for translation, "fix it" suggestions, or detailed edits. Read the current documentation and the app's privacy settings.</p>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Tool</th>
+<th scope="col" class="align-left">Typical processing</th>
+<th scope="col" class="align-left">What to verify</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Windows Narrator</td>
+<td class="align-left">On-device speech</td>
+<td class="align-left">Voice downloads and telemetry settings</td>
+</tr>
+<tr>
+<td class="align-left">Windows voice typing</td>
+<td class="align-left">Online, Azure Speech</td>
+<td class="align-left">Network requirement and Microsoft privacy terms</td>
+</tr>
+<tr>
+<td class="align-left">Windows Voice access</td>
+<td class="align-left">On-device after setup</td>
+<td class="align-left">Language downloads and permissions</td>
+</tr>
+<tr>
+<td class="align-left">Windows Live captions</td>
+<td class="align-left">On-device</td>
+<td class="align-left">Microphone consent and language packs</td>
+</tr>
+<tr>
+<td class="align-left">macOS VoiceOver</td>
+<td class="align-left">On-device</td>
+<td class="align-left">Voice downloads and analytics</td>
+</tr>
+<tr>
+<td class="align-left">macOS Dictation</td>
+<td class="align-left">On-device in many languages</td>
+<td class="align-left">Keyboard settings show processing details</td>
+</tr>
+<tr>
+<td class="align-left">macOS Live Captions</td>
+<td class="align-left">On-device</td>
+<td class="align-left">Apple silicon requirement and language packs</td>
+</tr>
+<tr>
+<td class="align-left">iOS/iPadOS Dictation</td>
+<td class="align-left">On-device in many languages</td>
+<td class="align-left">Search fields may send text to a search engine</td>
+</tr>
+<tr>
+<td class="align-left">iOS/iPadOS Live Captions</td>
+<td class="align-left">On-device</td>
+<td class="align-left">Call caption retention setting</td>
+</tr>
+<tr>
+<td class="align-left">Android TalkBack</td>
+<td class="align-left">On-device</td>
+<td class="align-left">Accessibility service permission</td>
+</tr>
+<tr>
+<td class="align-left">Gboard voice typing</td>
+<td class="align-left">On-device for many features; some online</td>
+<td class="align-left">Privacy settings and advanced features</td>
+</tr>
+<tr>
+<td class="align-left">Android Live Caption</td>
+<td class="align-left">On-device</td>
+<td class="align-left">Language pack and call captioning</td>
+</tr>
+<tr>
+<td class="align-left">Android Live Transcribe</td>
+<td class="align-left">On-device or cloud depending on language/settings</td>
+<td class="align-left">Offline packs and transcript retention</td>
+</tr>
+<tr>
+<td class="align-left">Orca</td>
+<td class="align-left">On-device</td>
+<td class="align-left">Speech Dispatcher and voice engine</td>
+</tr>
+<tr>
+<td class="align-left">Linux dictation tools</td>
+<td class="align-left">Varies by tool and model</td>
+<td class="align-left">Model location, network access, input backend</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Vendors update these details. Treat the table as a starting point, not a permanent guarantee.</p>
+<h2 id="permissions-are-power">Permissions are power</h2>
+<ul>
+<li><strong>Microphone</strong> lets an app hear you. Grant it only to apps you use for dictation or captions.
+</li>
+<li><strong>Speech recognition</strong> on Apple devices lets an app convert speech to text. It is separate from microphone access.
+</li>
+<li><strong>Accessibility service</strong> on Android lets an app read the screen and perform actions. This is extremely powerful. Only grant it to trusted apps.
+</li>
+<li><strong>Screen recording</strong> on macOS lets an app capture screen content. Prefer built-in tools that do not need it.
+</li>
+<li><strong>Input monitoring</strong> on macOS lets an app watch keyboard or input events. Dictation tools may need it to type into other apps.
+</li>
+<li><strong>Notifications</strong> are lower risk but can reveal sensitive content on a lock screen.
+</li>
+</ul>
+<p>Review permissions periodically. Revoke access for apps you no longer use.</p>
+<h2 id="consent-and-other-people">Consent and other people</h2>
+<p>Captioning a conversation creates a text record of someone else's speech. In many places, that requires consent or at least notice. Ethical practice:</p>
+<ul>
+<li>Tell people when captions or transcription are on.
+</li>
+<li>Explain whether the text is saved.
+</li>
+<li>Ask before recording a call or meeting.
+</li>
+<li>Do not share transcripts without permission.
+</li>
+<li>Give people a way to opt out.
+</li>
+<li>Follow workplace policy and applicable law.
+</li>
+</ul>
+<p>This matters especially in healthcare, education, legal settings, and journalism.</p>
+<h2 id="sensitive-information">Sensitive information</h2>
+<p>Do not dictate or caption:</p>
+<ul>
+<li>Passwords and passcodes.
+</li>
+<li>Full payment card numbers.
+</li>
+<li>Government identification numbers.
+</li>
+<li>Account recovery codes.
+</li>
+<li>Client secrets or trade secrets.
+</li>
+<li>Protected health information without approval.
+</li>
+<li>Anything you would not want stored on a vendor's server.
+</li>
+</ul>
+<p>If you must handle sensitive information, use an approved on-device tool, confirm retention, and follow your organization's policy.</p>
+<h2 id="healthcare-workers-extra-care">Healthcare workers: extra care</h2>
+<p>This manual is education only. It is not medical advice and does not create a clinical standard.</p>
+<p>If you work in healthcare:</p>
+<ul>
+<li>Treat consumer captioning and dictation as potential disclosures of patient information.
+</li>
+<li>Check whether the tool is approved by your employer.
+</li>
+<li>Do not assume a consumer app is HIPAA-compliant. Many vendors explicitly say it is not.
+</li>
+<li>Use a qualified medical interpreter for language access. Do not rely on machine translation for clinical communication.
+</li>
+<li>Verify medication names, doses, and instructions in writing.
+</li>
+<li>Do not use captions as the sole record of a consent conversation.
+</li>
+<li>Do not rely on captions in an emergency.
+</li>
+</ul>
+<p>The same caution applies to legal, financial, and social-services work.</p>
+<h2 id="minors-and-vulnerable-people">Minors and vulnerable people</h2>
+<ul>
+<li>Get consent from a parent or guardian when required.
+</li>
+<li>Do not record or transcribe a child's private conversation without a clear reason.
+</li>
+<li>Be careful with captions in classrooms; other students may be identifiable.
+</li>
+<li>Do not publish transcripts that reveal a vulnerable person's identity.
+</li>
+</ul>
+<h2 id="workplace-considerations">Workplace considerations</h2>
+<ul>
+<li>Ask whether the device is managed by IT.
+</li>
+<li>Check whether accessibility software is allowed.
+</li>
+<li>Use employer-approved tools for confidential meetings.
+</li>
+<li>Do not install browser extensions that request access to all sites without approval.
+</li>
+<li>Report inaccessible software to IT or the vendor.
+</li>
+</ul>
+<p>Accessibility accommodations are often a legal right, but the specific process depends on where you work.</p>
+<h2 id="deletion-and-retention">Deletion and retention</h2>
+<p>Ask:</p>
+<ul>
+<li>Does the app keep audio?
+</li>
+<li>Does it keep transcripts?
+</li>
+<li>For how long?
+</li>
+<li>Can I delete them?
+</li>
+<li>Are they backed up?
+</li>
+<li>Are they used to train models?
+</li>
+<li>Can I opt out?
+</li>
+</ul>
+<p>Turn off training or personalization where possible. Delete old recordings and transcripts. Check cloud storage and backups, not just the app.</p>
+<h2 id="privacy-settings-to-check">Privacy settings to check</h2>
+<h3 id="windows">Windows</h3>
+<ul>
+<li><strong>Settings &gt; Privacy &amp; security &gt; Microphone</strong>
+</li>
+<li><strong>Settings &gt; Privacy &amp; security &gt; Speech</strong>
+</li>
+<li><strong>Settings &gt; Privacy &amp; security &gt; Diagnostics &amp; feedback</strong>
+</li>
+<li><strong>Settings &gt; Accessibility &gt; Captions</strong> for caption options
+</li>
+</ul>
+<h3 id="macos">macOS</h3>
+<ul>
+<li><strong>System Settings &gt; Privacy &amp; Security &gt; Microphone</strong>
+</li>
+<li><strong>System Settings &gt; Privacy &amp; Security &gt; Speech Recognition</strong>
+</li>
+<li><strong>System Settings &gt; Privacy &amp; Security &gt; Accessibility</strong>
+</li>
+<li><strong>System Settings &gt; Keyboard &gt; Dictation</strong> for processing details
+</li>
+</ul>
+<h3 id="ios-and-ipados">iOS and iPadOS</h3>
+<ul>
+<li><strong>Settings &gt; Privacy &amp; Security &gt; Microphone</strong>
+</li>
+<li><strong>Settings &gt; Privacy &amp; Security &gt; Speech Recognition</strong>
+</li>
+<li><strong>Settings &gt; Accessibility &gt; Live Captions</strong> for call caption retention
+</li>
+</ul>
+<h3 id="android">Android</h3>
+<ul>
+<li><strong>Settings &gt; Apps &gt; [app] &gt; Permissions</strong>
+</li>
+<li><strong>Settings &gt; Accessibility</strong> for enabled services
+</li>
+<li><strong>Gboard &gt; Settings &gt; Privacy</strong>
+</li>
+<li><strong>Live Transcribe &gt; Settings</strong> for offline and transcript options
+</li>
+</ul>
+<h3 id="linux">Linux</h3>
+<ul>
+<li>Check your desktop's microphone permissions and any sandboxing (Flatpak, Snap, or portal settings).
+</li>
+<li>Check whether the dictation tool has network access.
+</li>
+<li>Check where models and transcripts are stored in your home directory.
+</li>
+<li>Remove models and recordings you no longer need.
+</li>
+</ul>
+<h2 id="a-privacy-review-you-can-do-in-ten-minutes">A privacy review you can do in ten minutes</h2>
+<ul class="task-list">
+<li class="task-item"><input class="task-check" type="checkbox" id="11-privacy-and-safety-task-0" data-key="11-privacy-and-safety-task-0"><label for="11-privacy-and-safety-task-0">List the accessibility apps and services you have enabled.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="11-privacy-and-safety-task-1" data-key="11-privacy-and-safety-task-1"><label for="11-privacy-and-safety-task-1">For each one, ask: does it need microphone, screen, or accessibility access?</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="11-privacy-and-safety-task-2" data-key="11-privacy-and-safety-task-2"><label for="11-privacy-and-safety-task-2">Revoke access for anything you do not use.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="11-privacy-and-safety-task-3" data-key="11-privacy-and-safety-task-3"><label for="11-privacy-and-safety-task-3">Check whether dictation and captions are on-device or cloud-based.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="11-privacy-and-safety-task-4" data-key="11-privacy-and-safety-task-4"><label for="11-privacy-and-safety-task-4">Turn off model training or personalization where possible.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="11-privacy-and-safety-task-5" data-key="11-privacy-and-safety-task-5"><label for="11-privacy-and-safety-task-5">Delete old transcripts and recordings.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="11-privacy-and-safety-task-6" data-key="11-privacy-and-safety-task-6"><label for="11-privacy-and-safety-task-6">Check whether your lock screen shows sensitive notifications.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="11-privacy-and-safety-task-7" data-key="11-privacy-and-safety-task-7"><label for="11-privacy-and-safety-task-7">Confirm your workplace policy for confidential information.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="11-privacy-and-safety-task-8" data-key="11-privacy-and-safety-task-8"><label for="11-privacy-and-safety-task-8">Write down one rule you will follow, such as "no patient information in consumer dictation."</label>
+</li>
+</ul>
+<h2 id="safety-limits">Safety limits</h2>
+<ul>
+<li>Do not rely on captions or speech recognition in an emergency.
+</li>
+<li>Do not use screen recognition or image descriptions for navigation without a reliable backup.
+</li>
+<li>Do not use machine transcription as the only record of a high-stakes conversation.
+</li>
+<li>Do not assume a feature works in every language, accent, or noisy environment.
+</li>
+<li>Keep a non-digital backup for critical information.
+</li>
+</ul>
+<h2 id="if-something-goes-wrong">If something goes wrong</h2>
+<ul>
+<li>Turn off the microphone or caption feature.
+</li>
+<li>Revoke the app's permission.
+</li>
+<li>Delete the transcript or recording if possible.
+</li>
+<li>Tell your privacy or security contact at work if sensitive data may have been disclosed.
+</li>
+<li>Do not post the data publicly while asking for help.
+</li>
+<li>Follow your organization's incident process.
+</li>
+</ul>
+<h2 id="official-privacy-resources">Official privacy resources</h2>
+<ul>
+<li><a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>
+</li>
+<li><a href="https://www.apple.com/privacy/">Apple Privacy</a>
+</li>
+<li><a href="https://policies.google.com/privacy">Google Privacy</a>
+</li>
+<li><a href="https://help.gnome.org/gnome-help/privacy.html">GNOME Privacy</a>
+</li>
+</ul>
+<p>Next: <a href="12-official-links.html">Official links</a>.</p>
+<nav class="page-nav" aria-label="Chapter navigation">
+<a class="page-nav-link page-nav-prev" href="10-troubleshooting.html"><span>Previous chapter</span><strong>Troubleshooting</strong></a>
+<a class="page-nav-link page-nav-next" href="12-official-links.html"><span>Next chapter</span><strong>Official links</strong></a>
+</nav>
+<p class="print-row"><button type="button" class="print-button" data-print>Print this page</button></p>
+</article>
+  </main>
+<aside class="toc" aria-label="On this page">
+<p class="toc-title">On this page</p>
+<ol class="toc-list">
+<li class="toc-h2"><a href="#the-central-question-where-does-the-audio-go">The central question: where does the audio go?</a></li>
+<li class="toc-h2"><a href="#permissions-are-power">Permissions are power</a></li>
+<li class="toc-h2"><a href="#consent-and-other-people">Consent and other people</a></li>
+<li class="toc-h2"><a href="#sensitive-information">Sensitive information</a></li>
+<li class="toc-h2"><a href="#healthcare-workers-extra-care">Healthcare workers: extra care</a></li>
+<li class="toc-h2"><a href="#minors-and-vulnerable-people">Minors and vulnerable people</a></li>
+<li class="toc-h2"><a href="#workplace-considerations">Workplace considerations</a></li>
+<li class="toc-h2"><a href="#deletion-and-retention">Deletion and retention</a></li>
+<li class="toc-h2"><a href="#privacy-settings-to-check">Privacy settings to check</a></li>
+<li class="toc-h3"><a href="#windows">Windows</a></li>
+<li class="toc-h3"><a href="#macos">macOS</a></li>
+<li class="toc-h3"><a href="#ios-and-ipados">iOS and iPadOS</a></li>
+<li class="toc-h3"><a href="#android">Android</a></li>
+<li class="toc-h3"><a href="#linux">Linux</a></li>
+<li class="toc-h2"><a href="#a-privacy-review-you-can-do-in-ten-minutes">A privacy review you can do in ten minutes</a></li>
+<li class="toc-h2"><a href="#safety-limits">Safety limits</a></li>
+<li class="toc-h2"><a href="#if-something-goes-wrong">If something goes wrong</a></li>
+<li class="toc-h2"><a href="#official-privacy-resources">Official privacy resources</a></li>
+</ol>
+<p class="toc-top"><a href="#main">Back to top</a></p>
+</aside>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Free Screen Reader and Dictation Guide</strong> &middot; A free, open educational guide. No trackers, no analytics, no external fonts.</p>
+    <p><a href="index.html">Home</a> &middot; <a href="12-official-links.html">Official links</a> &middot; <a href="11-privacy-and-safety.html">Privacy</a> &middot; <a href="13-glossary.html">Glossary</a></p>
+    <p class="credit">Created by Asdale Dynamics, LLC. Licensed under the MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>

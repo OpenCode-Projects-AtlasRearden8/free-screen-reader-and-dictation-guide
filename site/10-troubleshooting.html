@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting without the panic · Free Screen Reader and Dictation Guide</title>
+<meta name="description" content="Most accessibility problems are ordinary technology problems wearing a fancy hat. The microphone is muted. The wrong output device is selected. The app does...">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0f6b62">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">Aa</span>
+      <span class="brand-text"><strong>Free accessibility guide</strong><span>Screen readers &middot; dictation &middot; captions</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar">Chapters</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Chapters">
+    <label class="search-label" for="chapter-search">Filter chapters</label>
+    <input id="chapter-search" class="chapter-search" type="search" placeholder="Try &ldquo;captions&rdquo; or &ldquo;Windows&rdquo;" autocomplete="off">
+    <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+    <ol class="chapter-list">
+<li><a class="chapter-link" href="00-start-here.html"><span class="chapter-number">01</span><span>Start here</span></a></li>
+<li><a class="chapter-link" href="01-how-assistive-tech-works.html"><span class="chapter-number">02</span><span>How it works</span></a></li>
+<li><a class="chapter-link" href="02-windows.html"><span class="chapter-number">03</span><span>Windows</span></a></li>
+<li><a class="chapter-link" href="03-macos.html"><span class="chapter-number">04</span><span>macOS</span></a></li>
+<li><a class="chapter-link" href="04-linux.html"><span class="chapter-number">05</span><span>Linux</span></a></li>
+<li><a class="chapter-link" href="05-ios.html"><span class="chapter-number">06</span><span>iPhone and iPad</span></a></li>
+<li><a class="chapter-link" href="06-android.html"><span class="chapter-number">07</span><span>Android</span></a></li>
+<li><a class="chapter-link" href="07-dictation-playbook.html"><span class="chapter-number">08</span><span>Dictation playbook</span></a></li>
+<li><a class="chapter-link" href="08-live-captions-playbook.html"><span class="chapter-number">09</span><span>Captions playbook</span></a></li>
+<li><a class="chapter-link" href="09-setup-checklists.html"><span class="chapter-number">10</span><span>Setup checklists</span></a></li>
+<li><a class="chapter-link" href="10-troubleshooting.html" aria-current="page"><span class="chapter-number">11</span><span>Troubleshooting</span></a></li>
+<li><a class="chapter-link" href="11-privacy-and-safety.html"><span class="chapter-number">12</span><span>Privacy and safety</span></a></li>
+<li><a class="chapter-link" href="12-official-links.html"><span class="chapter-number">13</span><span>Official links</span></a></li>
+<li><a class="chapter-link" href="13-glossary.html"><span class="chapter-number">14</span><span>Glossary</span></a></li>
+    </ol>
+    <p class="sidebar-note"><a href="index.html">Guide home</a> &middot; <a href="09-setup-checklists.html">Checklists</a></p>
+  </nav>
+  <main id="main" class="content">
+<article class="prose">
+<p class="page-kicker">Chapter 11 &middot; Support</p>
+<h1 id="troubleshooting-without-the-panic">Troubleshooting without the panic</h1>
+<p>Most accessibility problems are ordinary technology problems wearing a fancy hat. The microphone is muted. The wrong output device is selected. The app does not expose its buttons. The language pack never finished downloading.</p>
+<p>Work from the outside in. Do not reset everything at once. Change one thing, test, and note the result.</p>
+<h2 id="the-five-minute-triage">The five-minute triage</h2>
+<ol>
+<li><strong>Is the device making any sound at all?</strong> Play a system sound or a video. If not, fix volume, output, and mute first.
+</li>
+<li><strong>Is the microphone working?</strong> Record a voice memo or use the system sound tester. If not, fix input and permission first.
+</li>
+<li><strong>Is the feature actually on?</strong> Check the toggle, the shortcut, and whether the feature turned itself off after a timeout.
+</li>
+<li><strong>Is the right app focused?</strong> Dictation and captions often follow the active window. Click the intended field or app.
+</li>
+<li><strong>Did anything update?</strong> An OS or app update can move settings, reset permissions, or change a shortcut.
+</li>
+</ol>
+<p>If all five are fine, move to the specific sections below.</p>
+<h2 id="no-speech-from-a-screen-reader">No speech from a screen reader</h2>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Check</th>
+<th scope="col" class="align-left">What to do</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Volume and output</td>
+<td class="align-left">Raise volume, unmute, and select the correct speakers or headphones.</td>
+</tr>
+<tr>
+<td class="align-left">Screen reader mute</td>
+<td class="align-left">Check the screen reader's own mute setting. Narrator, VoiceOver, TalkBack, and Orca each have one.</td>
+</tr>
+<tr>
+<td class="align-left">Speech rate</td>
+<td class="align-left">A very high rate can sound like silence or gibberish. Slow it down.</td>
+</tr>
+<tr>
+<td class="align-left">Voice download</td>
+<td class="align-left">Some natural voices require a download. Check the voice settings.</td>
+</tr>
+<tr>
+<td class="align-left">Speech service</td>
+<td class="align-left">On Linux, test <code>spd-say "hello"</code> to see whether Speech Dispatcher works outside Orca.</td>
+</tr>
+<tr>
+<td class="align-left">Bluetooth</td>
+<td class="align-left">Audio may be routed to a disconnected or distant Bluetooth device. Turn Bluetooth off and test.</td>
+</tr>
+<tr>
+<td class="align-left">Safe mode</td>
+<td class="align-left">If speech works in safe mode, a startup app or extension may be interfering.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="narrator-specific">Narrator-specific</h3>
+<ul>
+<li>Press <strong>Win+Ctrl+Enter</strong> to toggle.
+</li>
+<li>Press <strong>Ctrl</strong> to stop speech, then <strong>Narrator+R</strong> to read again.
+</li>
+<li>Open <strong>Win+Ctrl+N</strong> and check the voice and startup settings.
+</li>
+<li>If Narrator speaks before sign-in but not after, check the "start after sign-in" setting.
+</li>
+</ul>
+<h3 id="voiceover-specific">VoiceOver-specific</h3>
+<ul>
+<li>Press <strong>Cmd+F5</strong> and check the welcome dialog.
+</li>
+<li>Press <strong>Ctrl</strong> to pause or resume.
+</li>
+<li>Check <strong>VoiceOver Utility &gt; Speech &gt; Voices</strong> for Mute Speech.
+</li>
+<li>If VoiceOver is on but silent on one app, the app may not be accessible. Try another app.
+</li>
+</ul>
+<h3 id="talkback-specific">TalkBack-specific</h3>
+<ul>
+<li>Check media volume, not just ring volume.
+</li>
+<li>Open TalkBack settings and confirm speech is enabled.
+</li>
+<li>Run the TalkBack tutorial to confirm gestures.
+</li>
+<li>If TalkBack speaks in some apps but not others, the app may lack labels.
+</li>
+</ul>
+<h3 id="orca-specific">Orca-specific</h3>
+<ul>
+<li>Run <code>orca</code> in a terminal and read the error output.
+</li>
+<li>Test <code>spd-say "hello"</code>.
+</li>
+<li>Check that <code>speech-dispatcher</code> and a synthesizer such as <code>espeak-ng</code> are installed.
+</li>
+<li>Try <code>orca --replace</code> if an old instance is stuck.
+</li>
+</ul>
+<h2 id="dictation-inserts-nothing">Dictation inserts nothing</h2>
+<ol>
+<li>Confirm the cursor is in a text field.
+</li>
+<li>Confirm the microphone permission for the specific app.
+</li>
+<li>Confirm the correct input device is selected.
+</li>
+<li>Wait for the listening indicator before speaking.
+</li>
+<li>Check whether the tool requires internet.
+</li>
+<li>Check whether a language pack is installed.
+</li>
+<li>Restart the app, then the device.
+</li>
+</ol>
+<p>On macOS, check <strong>System Settings &gt; Privacy &amp; Security &gt; Microphone</strong> and <strong>Speech Recognition</strong>. On Windows, check <strong>Settings &gt; Privacy &amp; security &gt; Microphone</strong>. On Android, check the app's permission in <strong>Settings &gt; Apps &gt; [app] &gt; Permissions</strong>. On iOS, check <strong>Settings &gt; Privacy &amp; Security &gt; Microphone</strong>.</p>
+<h2 id="dictation-inserts-the-wrong-words">Dictation inserts the wrong words</h2>
+<ul>
+<li>Move the microphone closer.
+</li>
+<li>Use a headset.
+</li>
+<li>Reduce background noise.
+</li>
+<li>Speak one sentence at a time.
+</li>
+<li>Check the selected language and dialect.
+</li>
+<li>Add names to custom vocabulary.
+</li>
+<li>Slow down slightly.
+</li>
+<li>Proofread before sending.
+</li>
+</ul>
+<p>If the errors are consistently similar sounds, the model may be confusing homophones. Rephrase the sentence. If the errors are random, the audio is probably the problem.</p>
+<h2 id="captions-do-not-appear">Captions do not appear</h2>
+<ul>
+<li>Confirm the feature is on.
+</li>
+<li>Confirm audio is actually playing.
+</li>
+<li>Check whether the caption window is hidden, minimized, or behind another window.
+</li>
+<li>Check the selected source: app audio versus microphone.
+</li>
+<li>Download the language pack.
+</li>
+<li>Update the app or OS.
+</li>
+<li>Try a different video or app to isolate the problem.
+</li>
+</ul>
+<p>If captions work in one app but not another, the other app may use protected audio or a rendering path the caption tool cannot capture.</p>
+<h2 id="captions-are-inaccurate-or-delayed">Captions are inaccurate or delayed</h2>
+<ul>
+<li>Use a closer microphone.
+</li>
+<li>Reduce background noise.
+</li>
+<li>Avoid overlapping speakers.
+</li>
+<li>Match the language.
+</li>
+<li>Close heavy apps.
+</li>
+<li>Use a wired connection if the tool is cloud-based.
+</li>
+<li>Accept that some latency is normal.
+</li>
+<li>Use the meeting app's own captions when possible.
+</li>
+</ul>
+<p>Do not judge a caption tool by a single noisy test. Run the accuracy test in the <a href="08-live-captions-playbook.html">live captions playbook</a> in both quiet and noisy conditions.</p>
+<h2 id="a-screen-reader-cannot-read-an-app">A screen reader cannot read an app</h2>
+<p>The app may not expose accessibility information. Try:</p>
+<ul>
+<li>Updating the app.
+</li>
+<li>Using the app's own keyboard shortcuts.
+</li>
+<li>Using a browser instead of a desktop app, or the reverse.
+</li>
+<li>Turning on screen recognition or image descriptions, if available.
+</li>
+<li>Reporting the problem to the developer with the app name, version, OS version, and exact steps.
+</li>
+</ul>
+<p>A screen reader is not a camera. It can only announce what the app exposes. Custom-drawn interfaces are a common cause of silence.</p>
+<h2 id="keyboard-shortcuts-conflict">Keyboard shortcuts conflict</h2>
+<ul>
+<li>Screen readers use modifier keys to avoid conflicts. Learn the modifier.
+</li>
+<li>Some apps capture the same shortcut. Check the app's keyboard settings.
+</li>
+<li>On macOS, check <strong>System Settings &gt; Keyboard &gt; Keyboard Shortcuts</strong>.
+</li>
+<li>On Windows, check the app's settings and the Narrator command list.
+</li>
+<li>On Linux, check the desktop's keyboard shortcuts and Orca's keybindings.
+</li>
+<li>On Android, check TalkBack gesture customization.
+</li>
+</ul>
+<p>If a shortcut works in one app but not another, the app is probably intercepting it.</p>
+<h2 id="bluetooth-audio-problems">Bluetooth audio problems</h2>
+<ul>
+<li>Confirm the device is connected and selected as the output.
+</li>
+<li>Turn off Bluetooth and test with wired headphones or speakers.
+</li>
+<li>Re-pair the device.
+</li>
+<li>Check whether the microphone is using the headset profile, which can sound lower quality.
+</li>
+<li>Keep the device charged.
+</li>
+</ul>
+<p>Bluetooth adds latency. For live captions and dictation, wired audio is often more reliable.</p>
+<h2 id="performance-and-battery">Performance and battery</h2>
+<p>Screen readers, dictation, and captions all use CPU. On older devices:</p>
+<ul>
+<li>Close unused apps and browser tabs.
+</li>
+<li>Use a smaller or lower-quality speech model if the tool allows it.
+</li>
+<li>Turn off captioning when not needed.
+</li>
+<li>Keep the device plugged in for long sessions.
+</li>
+<li>Expect battery drain from always-listening features such as Sound Notifications.
+</li>
+</ul>
+<p>If the device becomes hot or sluggish, disable the feature and re-enable it only for the task at hand.</p>
+<h2 id="after-an-update">After an update</h2>
+<p>Updates can:</p>
+<ul>
+<li>Move settings to a new menu.
+</li>
+<li>Reset microphone or accessibility permissions.
+</li>
+<li>Change a keyboard shortcut.
+</li>
+<li>Require a new language download.
+</li>
+<li>Change which voice is used.
+</li>
+</ul>
+<p>Re-check the official documentation after a major update. If a feature disappeared, search Settings for its name before assuming it was removed.</p>
+<h2 id="when-to-reset">When to reset</h2>
+<p>Reset only one layer at a time:</p>
+<ol>
+<li>Restart the app.
+</li>
+<li>Restart the device.
+</li>
+<li>Toggle the feature off and on.
+</li>
+<li>Remove and re-add the language pack.
+</li>
+<li>Reset the feature's settings to default.
+</li>
+<li>Reinstall the app.
+</li>
+<li>Reset the device only as a last resort, after a backup.
+</li>
+</ol>
+<p>Do not erase a device to fix a microphone permission.</p>
+<h2 id="how-to-report-a-bug-well">How to report a bug well</h2>
+<p>Include:</p>
+<ul>
+<li>Device model and OS version.
+</li>
+<li>App name and version.
+</li>
+<li>The exact feature and setting.
+</li>
+<li>Steps to reproduce.
+</li>
+<li>What you expected.
+</li>
+<li>What happened instead.
+</li>
+<li>Whether it works in another app.
+</li>
+<li>A screenshot or screen recording if it does not expose private information.
+</li>
+<li>Whether a screen reader, braille display, or switch is involved.
+</li>
+</ul>
+<p>Do not include passwords, medical records, client data, or personal information in a public bug report.</p>
+<h2 id="quick-reference">Quick reference</h2>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Symptom</th>
+<th scope="col" class="align-left">First thing to check</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">No sound</td>
+<td class="align-left">Volume, output device, mute</td>
+</tr>
+<tr>
+<td class="align-left">No dictation</td>
+<td class="align-left">Microphone permission, input device, focus</td>
+</tr>
+<tr>
+<td class="align-left">No captions</td>
+<td class="align-left">Feature toggle, audio source, language pack</td>
+</tr>
+<tr>
+<td class="align-left">Wrong words</td>
+<td class="align-left">Microphone distance, noise, language</td>
+</tr>
+<tr>
+<td class="align-left">Screen reader silent in one app</td>
+<td class="align-left">App accessibility, update, alternative app</td>
+</tr>
+<tr>
+<td class="align-left">Shortcut does nothing</td>
+<td class="align-left">Modifier key, app conflict, feature state</td>
+</tr>
+<tr>
+<td class="align-left">Everything broke after update</td>
+<td class="align-left">Settings moved, permission reset, language pack</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="official-support-routes">Official support routes</h2>
+<ul>
+<li><a href="https://www.microsoft.com/en-us/accessibility">Microsoft Accessibility support</a>
+</li>
+<li><a href="https://www.apple.com/accessibility/">Apple Accessibility</a>
+</li>
+<li><a href="https://support.google.com/accessibility/">Google Accessibility support</a>
+</li>
+<li><a href="https://help.gnome.org/gnome-help/a11y.html">GNOME Accessibility</a>
+</li>
+</ul>
+<p>Next: <a href="11-privacy-and-safety.html">Privacy and safety</a>.</p>
+<nav class="page-nav" aria-label="Chapter navigation">
+<a class="page-nav-link page-nav-prev" href="09-setup-checklists.html"><span>Previous chapter</span><strong>Setup checklists</strong></a>
+<a class="page-nav-link page-nav-next" href="11-privacy-and-safety.html"><span>Next chapter</span><strong>Privacy and safety</strong></a>
+</nav>
+<p class="print-row"><button type="button" class="print-button" data-print>Print this page</button></p>
+</article>
+  </main>
+<aside class="toc" aria-label="On this page">
+<p class="toc-title">On this page</p>
+<ol class="toc-list">
+<li class="toc-h2"><a href="#the-five-minute-triage">The five-minute triage</a></li>
+<li class="toc-h2"><a href="#no-speech-from-a-screen-reader">No speech from a screen reader</a></li>
+<li class="toc-h3"><a href="#narrator-specific">Narrator-specific</a></li>
+<li class="toc-h3"><a href="#voiceover-specific">VoiceOver-specific</a></li>
+<li class="toc-h3"><a href="#talkback-specific">TalkBack-specific</a></li>
+<li class="toc-h3"><a href="#orca-specific">Orca-specific</a></li>
+<li class="toc-h2"><a href="#dictation-inserts-nothing">Dictation inserts nothing</a></li>
+<li class="toc-h2"><a href="#dictation-inserts-the-wrong-words">Dictation inserts the wrong words</a></li>
+<li class="toc-h2"><a href="#captions-do-not-appear">Captions do not appear</a></li>
+<li class="toc-h2"><a href="#captions-are-inaccurate-or-delayed">Captions are inaccurate or delayed</a></li>
+<li class="toc-h2"><a href="#a-screen-reader-cannot-read-an-app">A screen reader cannot read an app</a></li>
+<li class="toc-h2"><a href="#keyboard-shortcuts-conflict">Keyboard shortcuts conflict</a></li>
+<li class="toc-h2"><a href="#bluetooth-audio-problems">Bluetooth audio problems</a></li>
+<li class="toc-h2"><a href="#performance-and-battery">Performance and battery</a></li>
+<li class="toc-h2"><a href="#after-an-update">After an update</a></li>
+<li class="toc-h2"><a href="#when-to-reset">When to reset</a></li>
+<li class="toc-h2"><a href="#how-to-report-a-bug-well">How to report a bug well</a></li>
+<li class="toc-h2"><a href="#quick-reference">Quick reference</a></li>
+<li class="toc-h2"><a href="#official-support-routes">Official support routes</a></li>
+</ol>
+<p class="toc-top"><a href="#main">Back to top</a></p>
+</aside>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Free Screen Reader and Dictation Guide</strong> &middot; A free, open educational guide. No trackers, no analytics, no external fonts.</p>
+    <p><a href="index.html">Home</a> &middot; <a href="12-official-links.html">Official links</a> &middot; <a href="11-privacy-and-safety.html">Privacy</a> &middot; <a href="13-glossary.html">Glossary</a></p>
+    <p class="credit">Created by Asdale Dynamics, LLC. Licensed under the MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>

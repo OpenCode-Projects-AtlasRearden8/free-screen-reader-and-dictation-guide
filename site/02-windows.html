@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows: Narrator, voice, and live captions · Free Screen Reader and Dictation Guide</title>
+<meta name="description" content="Windows includes a screen reader, two different speech-to-text systems, and a system-wide caption window. All are free. The exact options depend on whether...">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0f6b62">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">Aa</span>
+      <span class="brand-text"><strong>Free accessibility guide</strong><span>Screen readers &middot; dictation &middot; captions</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar">Chapters</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Chapters">
+    <label class="search-label" for="chapter-search">Filter chapters</label>
+    <input id="chapter-search" class="chapter-search" type="search" placeholder="Try &ldquo;captions&rdquo; or &ldquo;Windows&rdquo;" autocomplete="off">
+    <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+    <ol class="chapter-list">
+<li><a class="chapter-link" href="00-start-here.html"><span class="chapter-number">01</span><span>Start here</span></a></li>
+<li><a class="chapter-link" href="01-how-assistive-tech-works.html"><span class="chapter-number">02</span><span>How it works</span></a></li>
+<li><a class="chapter-link" href="02-windows.html" aria-current="page"><span class="chapter-number">03</span><span>Windows</span></a></li>
+<li><a class="chapter-link" href="03-macos.html"><span class="chapter-number">04</span><span>macOS</span></a></li>
+<li><a class="chapter-link" href="04-linux.html"><span class="chapter-number">05</span><span>Linux</span></a></li>
+<li><a class="chapter-link" href="05-ios.html"><span class="chapter-number">06</span><span>iPhone and iPad</span></a></li>
+<li><a class="chapter-link" href="06-android.html"><span class="chapter-number">07</span><span>Android</span></a></li>
+<li><a class="chapter-link" href="07-dictation-playbook.html"><span class="chapter-number">08</span><span>Dictation playbook</span></a></li>
+<li><a class="chapter-link" href="08-live-captions-playbook.html"><span class="chapter-number">09</span><span>Captions playbook</span></a></li>
+<li><a class="chapter-link" href="09-setup-checklists.html"><span class="chapter-number">10</span><span>Setup checklists</span></a></li>
+<li><a class="chapter-link" href="10-troubleshooting.html"><span class="chapter-number">11</span><span>Troubleshooting</span></a></li>
+<li><a class="chapter-link" href="11-privacy-and-safety.html"><span class="chapter-number">12</span><span>Privacy and safety</span></a></li>
+<li><a class="chapter-link" href="12-official-links.html"><span class="chapter-number">13</span><span>Official links</span></a></li>
+<li><a class="chapter-link" href="13-glossary.html"><span class="chapter-number">14</span><span>Glossary</span></a></li>
+    </ol>
+    <p class="sidebar-note"><a href="index.html">Guide home</a> &middot; <a href="09-setup-checklists.html">Checklists</a></p>
+  </nav>
+  <main id="main" class="content">
+<article class="prose">
+<p class="page-kicker">Chapter 03 &middot; Platform</p>
+<h1 id="windows-narrator-voice-and-live-captions">Windows: Narrator, voice, and live captions</h1>
+<p>Windows includes a screen reader, two different speech-to-text systems, and a system-wide caption window. All are free. The exact options depend on whether you are on Windows 10 or Windows 11, and on your edition and language.</p>
+<p>This chapter covers the tools most people need first:</p>
+<ul>
+<li><strong>Narrator</strong> for hearing and navigating Windows.
+</li>
+<li><strong>Voice typing</strong> for quick dictation in any text field.
+</li>
+<li><strong>Voice access</strong> for controlling the whole PC by voice on Windows 11.
+</li>
+<li><strong>Live captions</strong> for transcribing audio from apps, videos, and the microphone.
+</li>
+<li><strong>Read Aloud</strong> in Microsoft Edge for reading web pages and documents aloud.
+</li>
+</ul>
+<h2 id="what-is-available-on-your-version">What is available on your version</h2>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Feature</th>
+<th scope="col" class="align-left">Windows 10</th>
+<th scope="col" class="align-left">Windows 11</th>
+<th scope="col" class="align-left">Notes</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Narrator</td>
+<td class="align-left">Yes</td>
+<td class="align-left">Yes</td>
+<td class="align-left">Built in; no download</td>
+</tr>
+<tr>
+<td class="align-left">Voice typing</td>
+<td class="align-left">Yes</td>
+<td class="align-left">Yes</td>
+<td class="align-left">Needs internet; press Win+H</td>
+</tr>
+<tr>
+<td class="align-left">Voice access</td>
+<td class="align-left">No</td>
+<td class="align-left">Yes, 22H2 and later</td>
+<td class="align-left">On-device after setup; replaces Windows Speech Recognition on newer builds</td>
+</tr>
+<tr>
+<td class="align-left">Live captions</td>
+<td class="align-left">No</td>
+<td class="align-left">Yes, 22H2 and later</td>
+<td class="align-left">On-device; first use downloads language files</td>
+</tr>
+<tr>
+<td class="align-left">Read Aloud in Edge</td>
+<td class="align-left">Yes</td>
+<td class="align-left">Yes</td>
+<td class="align-left">Browser-based; not system-wide</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>If you are on Windows 10, Narrator and voice typing are still useful, and Edge Read Aloud can cover some reading tasks. Live captions and Voice access require Windows 11.</p>
+<h2 id="narrator-the-built-in-screen-reader">Narrator: the built-in screen reader</h2>
+<p>Narrator reads the screen and lets you navigate with the keyboard, a touchscreen, or a braille display. It works with the Start menu, Settings, File Explorer, Edge, Office apps, and many third-party applications.</p>
+<h3 id="turn-narrator-on-and-off">Turn Narrator on and off</h3>
+<ul>
+<li>Press <strong>Win+Ctrl+Enter</strong> to start or stop Narrator.
+</li>
+<li>Or open <strong>Settings &gt; Accessibility &gt; Narrator</strong> and turn it on.
+</li>
+<li>Press <strong>Win+Ctrl+N</strong> to open Narrator settings.
+</li>
+</ul>
+<p>The first time you start Narrator, it offers a quick start guide. Take it. The guide teaches the Narrator key, basic navigation, and how to stop speech.</p>
+<h3 id="the-narrator-key">The Narrator key</h3>
+<p>Narrator commands use a modifier key called the <strong>Narrator key</strong>. By default, either <strong>Caps Lock</strong> or <strong>Insert</strong> works. Commands are written like "Narrator+T" or "Narrator+Spacebar."</p>
+<p>You can change the Narrator key in settings if Caps Lock interferes with typing.</p>
+<h3 id="commands-worth-memorizing-first">Commands worth memorizing first</h3>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Press</th>
+<th scope="col" class="align-left">What it does</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Narrator+Space</td>
+<td class="align-left">Turn scan mode on or off</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+Right or Left arrow</td>
+<td class="align-left">Move to the next or previous item</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+Up or Down arrow</td>
+<td class="align-left">Read the current line or move by line, depending on mode</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+Ctrl+Right arrow</td>
+<td class="align-left">Move to the next paragraph or item, depending on mode</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+T</td>
+<td class="align-left">Read the window title</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+W</td>
+<td class="align-left">Read the window</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+R</td>
+<td class="align-left">Read from the current location</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+Ctrl+R</td>
+<td class="align-left">Read from the beginning</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+Tab</td>
+<td class="align-left">Read the current item</td>
+</tr>
+<tr>
+<td class="align-left">Ctrl</td>
+<td class="align-left">Stop speaking</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+1</td>
+<td class="align-left">Toggle input learning</td>
+</tr>
+<tr>
+<td class="align-left">Narrator+Esc</td>
+<td class="align-left">Exit Narrator</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>These are starting points, not the full list. The official command appendix is the source of truth and is linked at the end of this chapter.</p>
+<h3 id="scan-mode">Scan mode</h3>
+<p>Scan mode lets you read a document or web page with the arrow keys instead of tabbing through every control. Press <strong>Narrator+Space</strong> to toggle it.</p>
+<p>In scan mode:</p>
+<ul>
+<li><strong>Down arrow</strong> moves to the next line or block.
+</li>
+<li><strong>Up arrow</strong> moves to the previous line or block.
+</li>
+<li><strong>Right arrow</strong> moves by character.
+</li>
+<li><strong>Left arrow</strong> moves by character backward.
+</li>
+<li><strong>H</strong> jumps to the next heading in many contexts.
+</li>
+<li><strong>Tab</strong> leaves the content and moves to the next control.
+</li>
+</ul>
+<p>If the arrow keys stop working as expected, check whether scan mode is on. This is one of the most common sources of confusion.</p>
+<h3 id="practice-drill">Practice drill</h3>
+<ol>
+<li>Start Narrator with <strong>Win+Ctrl+Enter</strong>.
+</li>
+<li>Press <strong>Win</strong> to open Start. Use arrow keys to move through apps.
+</li>
+<li>Open <strong>Settings &gt; Accessibility</strong> and navigate to Narrator settings with the keyboard.
+</li>
+<li>Open a web page in Edge. Press <strong>Narrator+Space</strong> for scan mode, then use <strong>H</strong> to jump between headings.
+</li>
+<li>Press <strong>Ctrl</strong> to stop speech at any time.
+</li>
+<li>Exit with <strong>Narrator+Esc</strong>.
+</li>
+</ol>
+<p>If speech is too fast, use <strong>Narrator+Plus</strong> and <strong>Narrator+Minus</strong> to adjust speed. If you cannot hear it, check the output device and volume before changing Narrator settings.</p>
+<h3 id="natural-voices-and-language">Natural voices and language</h3>
+<p>Narrator can download more natural-sounding voices. In <strong>Settings &gt; Accessibility &gt; Narrator</strong>, look for voice selection and language options. Downloads may require internet. Some voices are larger and work better on newer hardware.</p>
+<p>The voice you choose for Narrator is separate from the voice used by Edge Read Aloud or Windows system text-to-speech. Changing one does not always change the others.</p>
+<h2 id="voice-typing-quick-dictation-with-winh">Voice typing: quick dictation with Win+H</h2>
+<p>Voice typing is the fastest way to get text into almost any Windows text field. It uses online speech recognition, so it needs an internet connection.</p>
+<h3 id="set-it-up">Set it up</h3>
+<ol>
+<li>Connect a microphone. A headset is best.
+</li>
+<li>Click into a text field where you can type.
+</li>
+<li>Press <strong>Win+H</strong>.
+</li>
+<li>Wait for the listening indicator, then speak.
+</li>
+<li>Say "stop listening" or press the microphone button to stop.
+</li>
+</ol>
+<h3 id="tips">Tips</h3>
+<ul>
+<li>Speak at a normal pace. Pause briefly between sentences.
+</li>
+<li>Say punctuation if it is not added automatically: "period," "comma," "question mark," "new line," "new paragraph."
+</li>
+<li>Use "delete that" or select and retype when a word is wrong.
+</li>
+<li>Press <strong>Win+Alt+H</strong> to move through the voice typing menu with the keyboard.
+</li>
+<li>Voice typing suppresses audio from your speakers to reduce echo, but a headset still improves accuracy.
+</li>
+</ul>
+<h3 id="what-it-is-not">What it is not</h3>
+<p>Voice typing does not control the whole PC. It only types into the focused text field. For commands such as "open File Explorer" or "click Save," use Voice access on Windows 11.</p>
+<p>Voice typing is also not private by default in the same way as an on-device feature. Microsoft documents it as online speech recognition powered by Azure Speech services. If the text is sensitive, check your organization's policy and the current Microsoft privacy documentation.</p>
+<h2 id="voice-access-control-the-pc-by-voice">Voice access: control the PC by voice</h2>
+<p>Voice access is a Windows 11 feature that lets you open apps, click controls, scroll, and dictate without touching the keyboard or mouse. It uses on-device speech recognition after the initial setup download.</p>
+<h3 id="requirements">Requirements</h3>
+<ul>
+<li>Windows 11, version 22H2 or later.
+</li>
+<li>A microphone.
+</li>
+<li>Internet for initial setup and language download.
+</li>
+<li>Available in English, Spanish, French, and German according to Microsoft's FAQ. Check the current language list before relying on it.
+</li>
+</ul>
+<h3 id="set-it-up-2">Set it up</h3>
+<ol>
+<li>Open <strong>Settings &gt; Accessibility &gt; Speech</strong>.
+</li>
+<li>Turn on <strong>Voice access</strong>.
+</li>
+<li>Follow the setup prompts and download the language files.
+</li>
+<li>Choose whether voice access starts before or after sign-in.
+</li>
+<li>Complete the voice access guide. It is a practice area, and it is worth the five minutes.
+</li>
+</ol>
+<p>You can also search Start for "voice access" and open it from there.</p>
+<h3 id="commands-to-try">Commands to try</h3>
+<ul>
+<li>"Voice access wake up" to start listening after sleep.
+</li>
+<li>"Open File Explorer."
+</li>
+<li>"Switch to Edge."
+</li>
+<li>"Show numbers" to put numbers on clickable items.
+</li>
+<li>"Click 3" to click the numbered item.
+</li>
+<li>"Scroll down."
+</li>
+<li>"Go to sleep" to stop listening without turning the feature off.
+</li>
+<li>"What can I say?" to see help.
+</li>
+</ul>
+<p>The exact command set changes. Microsoft publishes a command list linked from the setup page.</p>
+<h3 id="voice-access-versus-voice-typing">Voice access versus voice typing</h3>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left"></th>
+<th scope="col" class="align-left">Voice typing</th>
+<th scope="col" class="align-left">Voice access</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Shortcut</td>
+<td class="align-left">Win+H</td>
+<td class="align-left">Settings or Start</td>
+</tr>
+<tr>
+<td class="align-left">Scope</td>
+<td class="align-left">Types into a text field</td>
+<td class="align-left">Controls the whole PC</td>
+</tr>
+<tr>
+<td class="align-left">Internet</td>
+<td class="align-left">Required</td>
+<td class="align-left">Not required after setup</td>
+</tr>
+<tr>
+<td class="align-left">Best for</td>
+<td class="align-left">Drafting text</td>
+<td class="align-left">Hands-free navigation and editing</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>If voice access is running and you press <strong>Win+H</strong>, Windows may tell you to dictate through voice access instead.</p>
+<h2 id="live-captions-captions-for-any-audio">Live captions: captions for any audio</h2>
+<p>Live captions displays automatic captions for audio playing on your PC. It can also caption microphone input, which makes it useful for in-person conversations.</p>
+<h3 id="turn-it-on">Turn it on</h3>
+<ul>
+<li>Press <strong>Win+Ctrl+L</strong>.
+</li>
+<li>Or open <strong>Settings &gt; Accessibility &gt; Captions</strong> and turn on <strong>Live captions</strong>.
+</li>
+<li>Or use Quick Settings and the Accessibility flyout.
+</li>
+</ul>
+<p>The first time you use it, Windows asks for consent to process voice data and downloads language files. The processing is on-device. According to Microsoft, audio, voice data, and captions do not leave the device and captions are not stored.</p>
+<h3 id="use-it-well">Use it well</h3>
+<ol>
+<li>Start the audio or video you want to follow.
+</li>
+<li>Turn on Live captions.
+</li>
+<li>Drag the caption window where it is comfortable.
+</li>
+<li>Open the caption settings to change text size, style, and position.
+</li>
+<li>To caption people around you, enable the microphone option in the caption window.
+</li>
+</ol>
+<p>Live captions can translate on Copilot+ PCs running Windows 11 24H2 or later. Translation support is more limited than captioning and depends on the language pair. Do not assume it is available on every PC.</p>
+<h3 id="limitations">Limitations</h3>
+<ul>
+<li>It captions speech, not music lyrics or complex sound effects.
+</li>
+<li>Accuracy drops with background noise, overlapping speakers, and unusual names.
+</li>
+<li>It is not a substitute for a professional captioner in a legal, medical, or emergency setting.
+</li>
+<li>It may not capture audio from protected content or some apps.
+</li>
+</ul>
+<h2 id="edge-read-aloud-and-immersive-reader">Edge Read Aloud and Immersive Reader</h2>
+<p>If you mainly need to <strong>read</strong> rather than navigate, Microsoft Edge can read web pages, PDFs, and some documents aloud. This is often easier than learning a full screen reader.</p>
+<ul>
+<li>Open a page in Edge.
+</li>
+<li>Use the Read Aloud control in the address bar or the <strong>More</strong> menu.
+</li>
+<li>Use Immersive Reader to simplify the page, change spacing, and highlight lines.
+</li>
+</ul>
+<p>Read Aloud is not a screen reader. It reads content, not controls. Use Narrator when you need to operate the interface.</p>
+<h2 id="a-20-minute-windows-setup">A 20-minute Windows setup</h2>
+<ul class="task-list">
+<li class="task-item"><input class="task-check" type="checkbox" id="02-windows-task-0" data-key="02-windows-task-0"><label for="02-windows-task-0">Update Windows and restart if updates are pending.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="02-windows-task-1" data-key="02-windows-task-1"><label for="02-windows-task-1">Plug in or pair a microphone. Test it in <strong>Settings &gt; System &gt; Sound</strong>.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="02-windows-task-2" data-key="02-windows-task-2"><label for="02-windows-task-2">Start Narrator and complete the quick start.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="02-windows-task-3" data-key="02-windows-task-3"><label for="02-windows-task-3">Practice scan mode on a familiar web page.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="02-windows-task-4" data-key="02-windows-task-4"><label for="02-windows-task-4">Test voice typing in Notepad with one sentence.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="02-windows-task-5" data-key="02-windows-task-5"><label for="02-windows-task-5">On Windows 11, open Voice access and complete its guide.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="02-windows-task-6" data-key="02-windows-task-6"><label for="02-windows-task-6">Turn on Live captions and caption a short video.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="02-windows-task-7" data-key="02-windows-task-7"><label for="02-windows-task-7">Decide which feature you will use daily and write its shortcut on a note.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="02-windows-task-8" data-key="02-windows-task-8"><label for="02-windows-task-8">Turn off any feature you do not need. You can always turn it back on.</label>
+</li>
+</ul>
+<h2 id="if-this-does-not-work">If this does not work</h2>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Problem</th>
+<th scope="col" class="align-left">Try this</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Narrator is silent</td>
+<td class="align-left">Check volume, output device, and whether Narrator is muted. Press Ctrl to stop speech, then Narrator+R to read again.</td>
+</tr>
+<tr>
+<td class="align-left">Narrator reads too fast</td>
+<td class="align-left">Narrator+Minus to slow down; adjust voice speed in settings.</td>
+</tr>
+<tr>
+<td class="align-left">Voice typing hears nothing</td>
+<td class="align-left">Check microphone permission in <strong>Settings &gt; Privacy &amp; security &gt; Microphone</strong>. Make sure the correct input device is selected.</td>
+</tr>
+<tr>
+<td class="align-left">Voice typing inserts wrong words</td>
+<td class="align-left">Use a headset, reduce background noise, speak punctuation, and proofread.</td>
+</tr>
+<tr>
+<td class="align-left">Voice access will not start</td>
+<td class="align-left">Confirm Windows 11 22H2 or later, install pending updates, and complete the language download.</td>
+</tr>
+<tr>
+<td class="align-left">Live captions is missing</td>
+<td class="align-left">Confirm Windows 11 22H2 or later. Check Windows Update and language availability.</td>
+</tr>
+<tr>
+<td class="align-left">Captions are delayed</td>
+<td class="align-left">Expect some latency. Close heavy apps, use a wired or close microphone, and avoid overlapping speech.</td>
+</tr>
+<tr>
+<td class="align-left">Audio feedback or echo</td>
+<td class="align-left">Use headphones, lower speaker volume, or disable microphone captioning when not needed.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="official-sources">Official sources</h2>
+<ul>
+<li><a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator">Complete guide to Narrator</a>
+</li>
+<li><a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-b-narrator-keyboard-commands-and-touch-gestures">Narrator keyboard commands and touch gestures</a>
+</li>
+<li><a href="https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc">Use voice typing to talk instead of type</a>
+</li>
+<li><a href="https://support.microsoft.com/en-us/accessibility/windows/voice-access/set-up-voice-access">Set up voice access</a>
+</li>
+<li><a href="https://support.microsoft.com/en-us/accessibility/windows/voice-access/use-voice-access-to-control-your-pc-author-text-with-your-voice">Use voice access to control your PC</a>
+</li>
+<li><a href="https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio">Use live captions</a>
+</li>
+<li><a href="https://www.microsoft.com/en-us/windows/accessibility-features">Windows accessibility features</a>
+</li>
+</ul>
+<p>Next: <a href="03-macos.html">macOS</a> or the <a href="07-dictation-playbook.html">dictation playbook</a>.</p>
+<nav class="page-nav" aria-label="Chapter navigation">
+<a class="page-nav-link page-nav-prev" href="01-how-assistive-tech-works.html"><span>Previous chapter</span><strong>How it works</strong></a>
+<a class="page-nav-link page-nav-next" href="03-macos.html"><span>Next chapter</span><strong>macOS</strong></a>
+</nav>
+<p class="print-row"><button type="button" class="print-button" data-print>Print this page</button></p>
+</article>
+  </main>
+<aside class="toc" aria-label="On this page">
+<p class="toc-title">On this page</p>
+<ol class="toc-list">
+<li class="toc-h2"><a href="#what-is-available-on-your-version">What is available on your version</a></li>
+<li class="toc-h2"><a href="#narrator-the-built-in-screen-reader">Narrator: the built-in screen reader</a></li>
+<li class="toc-h3"><a href="#turn-narrator-on-and-off">Turn Narrator on and off</a></li>
+<li class="toc-h3"><a href="#the-narrator-key">The Narrator key</a></li>
+<li class="toc-h3"><a href="#commands-worth-memorizing-first">Commands worth memorizing first</a></li>
+<li class="toc-h3"><a href="#scan-mode">Scan mode</a></li>
+<li class="toc-h3"><a href="#practice-drill">Practice drill</a></li>
+<li class="toc-h3"><a href="#natural-voices-and-language">Natural voices and language</a></li>
+<li class="toc-h2"><a href="#voice-typing-quick-dictation-with-winh">Voice typing: quick dictation with Win+H</a></li>
+<li class="toc-h3"><a href="#set-it-up">Set it up</a></li>
+<li class="toc-h3"><a href="#tips">Tips</a></li>
+<li class="toc-h3"><a href="#what-it-is-not">What it is not</a></li>
+<li class="toc-h2"><a href="#voice-access-control-the-pc-by-voice">Voice access: control the PC by voice</a></li>
+<li class="toc-h3"><a href="#requirements">Requirements</a></li>
+<li class="toc-h3"><a href="#set-it-up-2">Set it up</a></li>
+<li class="toc-h3"><a href="#commands-to-try">Commands to try</a></li>
+<li class="toc-h3"><a href="#voice-access-versus-voice-typing">Voice access versus voice typing</a></li>
+<li class="toc-h2"><a href="#live-captions-captions-for-any-audio">Live captions: captions for any audio</a></li>
+<li class="toc-h3"><a href="#turn-it-on">Turn it on</a></li>
+<li class="toc-h3"><a href="#use-it-well">Use it well</a></li>
+<li class="toc-h3"><a href="#limitations">Limitations</a></li>
+<li class="toc-h2"><a href="#edge-read-aloud-and-immersive-reader">Edge Read Aloud and Immersive Reader</a></li>
+<li class="toc-h2"><a href="#a-20-minute-windows-setup">A 20-minute Windows setup</a></li>
+<li class="toc-h2"><a href="#if-this-does-not-work">If this does not work</a></li>
+<li class="toc-h2"><a href="#official-sources">Official sources</a></li>
+</ol>
+<p class="toc-top"><a href="#main">Back to top</a></p>
+</aside>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Free Screen Reader and Dictation Guide</strong> &middot; A free, open educational guide. No trackers, no analytics, no external fonts.</p>
+    <p><a href="index.html">Home</a> &middot; <a href="12-official-links.html">Official links</a> &middot; <a href="11-privacy-and-safety.html">Privacy</a> &middot; <a href="13-glossary.html">Glossary</a></p>
+    <p class="credit">Created by Asdale Dynamics, LLC. Licensed under the MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>

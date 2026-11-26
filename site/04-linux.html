@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux: Orca, dictation, and captions · Free Screen Reader and Dictation Guide</title>
+<meta name="description" content="Linux is different from the other platforms in this manual. It has a strong free screen reader, Orca, built into the GNOME desktop and available on most...">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0f6b62">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">Aa</span>
+      <span class="brand-text"><strong>Free accessibility guide</strong><span>Screen readers &middot; dictation &middot; captions</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar">Chapters</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Chapters">
+    <label class="search-label" for="chapter-search">Filter chapters</label>
+    <input id="chapter-search" class="chapter-search" type="search" placeholder="Try &ldquo;captions&rdquo; or &ldquo;Windows&rdquo;" autocomplete="off">
+    <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+    <ol class="chapter-list">
+<li><a class="chapter-link" href="00-start-here.html"><span class="chapter-number">01</span><span>Start here</span></a></li>
+<li><a class="chapter-link" href="01-how-assistive-tech-works.html"><span class="chapter-number">02</span><span>How it works</span></a></li>
+<li><a class="chapter-link" href="02-windows.html"><span class="chapter-number">03</span><span>Windows</span></a></li>
+<li><a class="chapter-link" href="03-macos.html"><span class="chapter-number">04</span><span>macOS</span></a></li>
+<li><a class="chapter-link" href="04-linux.html" aria-current="page"><span class="chapter-number">05</span><span>Linux</span></a></li>
+<li><a class="chapter-link" href="05-ios.html"><span class="chapter-number">06</span><span>iPhone and iPad</span></a></li>
+<li><a class="chapter-link" href="06-android.html"><span class="chapter-number">07</span><span>Android</span></a></li>
+<li><a class="chapter-link" href="07-dictation-playbook.html"><span class="chapter-number">08</span><span>Dictation playbook</span></a></li>
+<li><a class="chapter-link" href="08-live-captions-playbook.html"><span class="chapter-number">09</span><span>Captions playbook</span></a></li>
+<li><a class="chapter-link" href="09-setup-checklists.html"><span class="chapter-number">10</span><span>Setup checklists</span></a></li>
+<li><a class="chapter-link" href="10-troubleshooting.html"><span class="chapter-number">11</span><span>Troubleshooting</span></a></li>
+<li><a class="chapter-link" href="11-privacy-and-safety.html"><span class="chapter-number">12</span><span>Privacy and safety</span></a></li>
+<li><a class="chapter-link" href="12-official-links.html"><span class="chapter-number">13</span><span>Official links</span></a></li>
+<li><a class="chapter-link" href="13-glossary.html"><span class="chapter-number">14</span><span>Glossary</span></a></li>
+    </ol>
+    <p class="sidebar-note"><a href="index.html">Guide home</a> &middot; <a href="09-setup-checklists.html">Checklists</a></p>
+  </nav>
+  <main id="main" class="content">
+<article class="prose">
+<p class="page-kicker">Chapter 05 &middot; Platform</p>
+<h1 id="linux-orca-dictation-and-captions">Linux: Orca, dictation, and captions</h1>
+<p>Linux is different from the other platforms in this manual. It has a strong free screen reader, Orca, built into the GNOME desktop and available on most distributions. It does <strong>not</strong> have a universal, system-wide dictation feature or a universal, system-wide live-caption feature comparable to Windows or macOS. Those gaps are real, and this chapter names them instead of pretending otherwise.</p>
+<p>You can still build a good free setup. The path is:</p>
+<ul>
+<li><strong>Orca</strong> for screen reading.
+</li>
+<li><strong>Speech Dispatcher</strong> and <strong>eSpeak NG</strong> for speech output.
+</li>
+<li>A local-first dictation app for voice typing, if your distribution does not yet include one.
+</li>
+<li><strong>Chrome Live Caption</strong> for browser audio, plus a phone or local transcription tool for other audio.
+</li>
+</ul>
+<p>This chapter assumes a desktop Linux system, not a server. Commands are examples for Debian/Ubuntu, Fedora, and Arch. Use your distribution's package manager if it differs.</p>
+<h2 id="what-is-built-in">What is built in</h2>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Feature</th>
+<th scope="col" class="align-left">Status on Linux</th>
+<th scope="col" class="align-left">Notes</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Orca screen reader</td>
+<td class="align-left">Built into GNOME; installable elsewhere</td>
+<td class="align-left">Free and open source; speech and braille</td>
+</tr>
+<tr>
+<td class="align-left">Speech output</td>
+<td class="align-left">Speech Dispatcher plus a synthesizer</td>
+<td class="align-left">Usually eSpeak NG; other voices can be added</td>
+</tr>
+<tr>
+<td class="align-left">System-wide dictation</td>
+<td class="align-left">Not standard in GNOME or KDE Plasma as of late 2026</td>
+<td class="align-left">Ubuntu 26.10 introduced Myna; availability varies</td>
+</tr>
+<tr>
+<td class="align-left">System-wide live captions</td>
+<td class="align-left">Not standard</td>
+<td class="align-left">Chrome Live Caption covers browser audio; other apps need another tool</td>
+</tr>
+<tr>
+<td class="align-left">On-screen keyboard</td>
+<td class="align-left">Available in GNOME and KDE</td>
+<td class="align-left">Useful with a mouse, switch, or touch</td>
+</tr>
+<tr>
+<td class="align-left">Magnifier</td>
+<td class="align-left">Available in GNOME and KDE</td>
+<td class="align-left">Useful for low vision</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The important distinction: Orca is a first-class built-in. Dictation and captions are usually add-ons, distribution features, or browser features.</p>
+<h2 id="orca-the-built-in-screen-reader">Orca: the built-in screen reader</h2>
+<p>Orca reads the graphical desktop using speech and refreshable braille. It works with applications that support AT-SPI, the Linux accessibility infrastructure. That includes GTK, Qt, LibreOffice, Firefox, Chromium, and many others.</p>
+<h3 id="install-orca-if-it-is-missing">Install Orca if it is missing</h3>
+<p>On many GNOME systems Orca is already installed. If not:</p>
+<pre><code class="language-bash"># Debian or Ubuntu
+sudo apt install orca speech-dispatcher espeak-ng
+
+# Fedora
+sudo dnf install orca speech-dispatcher espeak-ng
+
+# Arch Linux
+sudo pacman -S orca speech-dispatcher espeak-ng</code></pre>
+<p>Package names can differ. Search your distribution's software center for "Orca" and "Speech Dispatcher" if a command fails.</p>
+<h3 id="turn-orca-on-and-off">Turn Orca on and off</h3>
+<ul>
+<li>In GNOME, press <strong>Super+Alt+S</strong> to toggle the screen reader.
+</li>
+<li>Or open <strong>Settings &gt; Accessibility</strong> and turn on <strong>Screen Reader</strong>.
+</li>
+<li>Or run <code>orca</code> in a terminal.
+</li>
+<li>To open Orca preferences, press <strong>Orca+Space</strong> while Orca is running, or run <code>orca --setup</code>.
+</li>
+</ul>
+<p>The Orca modifier is usually <strong>Insert</strong>. Some setups use <strong>Caps Lock</strong>. Check the Orca preferences if a command does not work.</p>
+<h3 id="commands-worth-memorizing-first">Commands worth memorizing first</h3>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Press</th>
+<th scope="col" class="align-left">What it does</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Super+Alt+S</td>
+<td class="align-left">Toggle Orca in GNOME</td>
+</tr>
+<tr>
+<td class="align-left">Orca+Space</td>
+<td class="align-left">Open Orca preferences</td>
+</tr>
+<tr>
+<td class="align-left">Orca+H</td>
+<td class="align-left">Enter Learn Mode</td>
+</tr>
+<tr>
+<td class="align-left">Esc</td>
+<td class="align-left">Exit Learn Mode</td>
+</tr>
+<tr>
+<td class="align-left">Orca+Left or Right arrow</td>
+<td class="align-left">Move to the previous or next object</td>
+</tr>
+<tr>
+<td class="align-left">Orca+Up or Down arrow</td>
+<td class="align-left">Move by line or item, depending on context</td>
+</tr>
+<tr>
+<td class="align-left">Orca+Enter</td>
+<td class="align-left">Activate the current item</td>
+</tr>
+<tr>
+<td class="align-left">Orca+Tab</td>
+<td class="align-left">Read the current item</td>
+</tr>
+<tr>
+<td class="align-left">Orca+End</td>
+<td class="align-left">Read from the current location to the end</td>
+</tr>
+<tr>
+<td class="align-left">Orca+Home</td>
+<td class="align-left">Read from the beginning</td>
+</tr>
+<tr>
+<td class="align-left">Numpad Plus</td>
+<td class="align-left">Read from the current location, depending on layout</td>
+</tr>
+<tr>
+<td class="align-left">Numpad Enter</td>
+<td class="align-left">Activate the current item, depending on layout</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Orca has desktop and laptop keyboard layouts. The exact bindings differ. Use <strong>Learn Mode</strong> to discover what a key does without triggering it. The official command reference is the source of truth.</p>
+<h3 id="learn-mode">Learn Mode</h3>
+<p>Press <strong>Orca+H</strong>. Orca announces each key you press and the command it is bound to. Press <strong>Esc</strong> to leave. This is the fastest way to learn Orca because it adapts to your keyboard layout.</p>
+<h3 id="flat-review">Flat review</h3>
+<p>Flat review lets you explore a window spatially, as if you were moving a cursor over the screen. It is useful for reading text that is not in a normal document flow, such as a dialog or a custom app. Commands are in the Orca command reference; many users bind flat review to the numeric keypad.</p>
+<h3 id="practice-drill">Practice drill</h3>
+<ol>
+<li>Start Orca with <strong>Super+Alt+S</strong>.
+</li>
+<li>Open <strong>Settings &gt; Accessibility</strong> and navigate with the arrow and Tab keys.
+</li>
+<li>Press <strong>Orca+H</strong> and press a few keys to hear what they do. Press <strong>Esc</strong>.
+</li>
+<li>Open Firefox or Chromium and load a familiar page. Use Orca's structural navigation to move by heading and link.
+</li>
+<li>Open a text editor and type a sentence. Check whether Orca echoes characters and words.
+</li>
+<li>Press <strong>Orca+Space</strong> to open preferences and adjust speech rate and voice.
+</li>
+</ol>
+<p>If speech is slow or robotic, install a better synthesizer or voice. eSpeak NG is reliable and small; other synthesizers may sound more natural but require more setup.</p>
+<h2 id="the-linux-dictation-gap">The Linux dictation gap</h2>
+<p>As of late 2026, GNOME and KDE Plasma do not ship a universal dictation shortcut that types into any focused app. This is not a failure of your setup. It is a platform gap.</p>
+<p>Ubuntu 26.10 introduced <strong>Myna</strong>, an on-device speech-to-text project for Ubuntu Desktop. It targets GNOME on Wayland, prioritizes local processing, and is designed to be a first-class dictation experience. Availability may depend on your Ubuntu edition, installation type, and updates. Check whether Myna is present before installing a third-party tool.</p>
+<p>If Myna is not available, choose a free local-first option:</p>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Tool</th>
+<th scope="col" class="align-left">Type</th>
+<th scope="col" class="align-left">Good for</th>
+<th scope="col" class="align-left">Notes</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Speech Note</td>
+<td class="align-left">Desktop app with local models</td>
+<td class="align-left">Transcribing in its own window; privacy</td>
+<td class="align-left">Flatpak; not always system-wide typing</td>
+</tr>
+<tr>
+<td class="align-left">Handy</td>
+<td class="align-left">Press-to-talk desktop app</td>
+<td class="align-left">Offline dictation into other apps</td>
+<td class="align-left">Free and open source; Wayland support varies</td>
+</tr>
+<tr>
+<td class="align-left">nerd-dictation</td>
+<td class="align-left">Script using VOSK</td>
+<td class="align-left">X11 users who like configuration</td>
+<td class="align-left">On Wayland, needs an input tool such as ydotool or dotool</td>
+</tr>
+<tr>
+<td class="align-left">Vocalinux</td>
+<td class="align-left">Desktop app with local engines</td>
+<td class="align-left">X11 and Wayland, packaged builds</td>
+<td class="align-left">Free and open source; check current release notes</td>
+</tr>
+<tr>
+<td class="align-left">Myna</td>
+<td class="align-left">Ubuntu desktop feature</td>
+<td class="align-left">Ubuntu 26.10+ on GNOME Wayland</td>
+<td class="align-left">Newer; confirm availability on your install</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Do not install random "speech to text" browser extensions that ask for access to every page. Prefer tools whose source code and privacy documentation you can inspect.</p>
+<h3 id="wayland-and-x11-matter">Wayland and X11 matter</h3>
+<p>Dictation tools often work by simulating keystrokes. On <strong>X11</strong>, this is relatively unrestricted. On <strong>Wayland</strong>, compositors intentionally restrict global input injection. That is a security feature, not a bug.</p>
+<p>Check your session type:</p>
+<pre><code class="language-bash">echo "$XDG_SESSION_TYPE"</code></pre>
+<p>If it prints <code>wayland</code>, a dictation tool may need:</p>
+<ul>
+<li>A supported input backend such as <code>wtype</code>, <code>ydotool</code>, or <code>dotool</code>.
+</li>
+<li>Permission to access <code>/dev/uinput</code>.
+</li>
+<li>A desktop-specific extension or portal.
+</li>
+<li>A clipboard-based fallback instead of direct typing.
+</li>
+</ul>
+<p>If it prints <code>x11</code>, older tools such as nerd-dictation with xdotool are more likely to work out of the box.</p>
+<h3 id="a-pragmatic-dictation-workflow">A pragmatic dictation workflow</h3>
+<p>If system-wide dictation is unreliable on your setup:</p>
+<ol>
+<li>Use Speech Note or a local Whisper tool to transcribe in its own window.
+</li>
+<li>Copy the text.
+</li>
+<li>Paste it into the app you are using.
+</li>
+<li>Keep sensitive audio local and delete recordings when done.
+</li>
+</ol>
+<p>This is less elegant than Windows voice typing, but it is private and dependable.</p>
+<h2 id="live-captions-on-linux">Live captions on Linux</h2>
+<p>There is no universal built-in live-caption window in GNOME or KDE. Practical free options:</p>
+<h3 id="chrome-live-caption">Chrome Live Caption</h3>
+<p>Chrome on Windows, macOS, and Linux can caption audio and video played in the browser. Processing is local according to Google, and captions are not stored. This covers web videos, web calls, and media files you open in Chrome.</p>
+<ol>
+<li>Open Chrome.
+</li>
+<li>Go to <strong>Settings &gt; Accessibility &gt; Captions</strong> on Linux.
+</li>
+<li>Turn on <strong>Live Caption</strong>.
+</li>
+<li>Add languages if needed.
+</li>
+<li>Play audio in Chrome.
+</li>
+</ol>
+<p>Chrome Live Caption is not system-wide. It will not caption a native video player, a desktop meeting app, or a conversation in the room.</p>
+<h3 id="browser-and-app-captions">Browser and app captions</h3>
+<ul>
+<li>Many video sites and meeting apps have their own caption or transcript features. Look for a <strong>CC</strong> button, a transcript panel, or an accessibility menu.
+</li>
+<li>Firefox and Chromium support platform caption settings where the site provides captions.
+</li>
+<li>Some video players can display subtitles from a file. This is not live transcription, but it is often better than automatic captions when a prepared subtitle file exists.
+</li>
+</ul>
+<h3 id="use-a-phone-as-a-caption-device">Use a phone as a caption device</h3>
+<p>For in-person conversations, a phone running Android Live Transcribe or iPhone Live Captions can act as a second screen. Put the phone on the table with the microphone toward the speaker. This is often more accurate than trying to caption through a laptop microphone in a noisy room.</p>
+<h3 id="local-transcription-tools">Local transcription tools</h3>
+<p>If you need a saved transcript and privacy matters, use a local Whisper-based tool. Many are free and open source. Check:</p>
+<ul>
+<li>Whether the model runs locally or sends audio to a service.
+</li>
+<li>Where recordings and transcripts are stored.
+</li>
+<li>Whether you can delete them easily.
+</li>
+<li>How much CPU, GPU, and RAM the model needs.
+</li>
+</ul>
+<p>Do not assume "open source" means "no network." Read the documentation.</p>
+<h2 id="accessibility-settings-in-gnome">Accessibility settings in GNOME</h2>
+<p>Useful built-in settings:</p>
+<ul>
+<li><strong>Settings &gt; Accessibility &gt; Seeing:</strong> screen reader, magnifier, high contrast, large text.
+</li>
+<li><strong>Settings &gt; Accessibility &gt; Hearing:</strong> visual alerts, mono audio.
+</li>
+<li><strong>Settings &gt; Accessibility &gt; Typing:</strong> on-screen keyboard, sticky keys, slow keys, bounce keys.
+</li>
+<li><strong>Settings &gt; Accessibility &gt; Pointing and Clicking:</strong> mouse keys, click assist.
+</li>
+<li><strong>Settings &gt; Region &amp; Language:</strong> input sources and keyboard layouts.
+</li>
+</ul>
+<p>KDE Plasma has a comparable Accessibility section in System Settings. The names differ, but the categories are similar.</p>
+<h2 id="a-30-minute-linux-setup">A 30-minute Linux setup</h2>
+<ul class="task-list">
+<li class="task-item"><input class="task-check" type="checkbox" id="04-linux-task-0" data-key="04-linux-task-0"><label for="04-linux-task-0">Confirm your desktop environment and whether you are on Wayland or X11.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="04-linux-task-1" data-key="04-linux-task-1"><label for="04-linux-task-1">Install Orca and Speech Dispatcher if they are missing.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="04-linux-task-2" data-key="04-linux-task-2"><label for="04-linux-task-2">Start Orca and complete a short navigation drill.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="04-linux-task-3" data-key="04-linux-task-3"><label for="04-linux-task-3">Use Learn Mode to discover the Orca modifier and basic commands.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="04-linux-task-4" data-key="04-linux-task-4"><label for="04-linux-task-4">Test a local dictation tool in its own window, or check whether Myna is available.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="04-linux-task-5" data-key="04-linux-task-5"><label for="04-linux-task-5">Turn on Chrome Live Caption and caption a web video.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="04-linux-task-6" data-key="04-linux-task-6"><label for="04-linux-task-6">Test captions with your phone as a second device.</label>
+</li>
+<li class="task-item"><input class="task-check" type="checkbox" id="04-linux-task-7" data-key="04-linux-task-7"><label for="04-linux-task-7">Write down which tools you will actually maintain. Linux setups can become fragile if you install too many overlapping packages.</label>
+</li>
+</ul>
+<h2 id="if-this-does-not-work">If this does not work</h2>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Problem</th>
+<th scope="col" class="align-left">Try this</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Orca does not start</td>
+<td class="align-left">Install <code>orca</code> and <code>speech-dispatcher</code>. Check that a speech synthesizer such as <code>espeak-ng</code> is installed. Run <code>orca</code> in a terminal to see errors.</td>
+</tr>
+<tr>
+<td class="align-left">Orca starts but is silent</td>
+<td class="align-left">Check volume, output device, and Speech Dispatcher. Test <code>spd-say "hello"</code> in a terminal.</td>
+</tr>
+<tr>
+<td class="align-left">Orca commands do not work</td>
+<td class="align-left">Confirm the Orca modifier. Try Insert instead of Caps Lock, or check preferences.</td>
+</tr>
+<tr>
+<td class="align-left">Orca reads some apps poorly</td>
+<td class="align-left">The app may not expose accessibility information. Try a different app or report the issue.</td>
+</tr>
+<tr>
+<td class="align-left">Dictation types nothing</td>
+<td class="align-left">Check whether you are on Wayland. Confirm the input backend, permissions, and microphone.</td>
+</tr>
+<tr>
+<td class="align-left">Dictation is inaccurate</td>
+<td class="align-left">Use a headset, reduce noise, choose the right language model, and proofread.</td>
+</tr>
+<tr>
+<td class="align-left">Chrome Live Caption is missing</td>
+<td class="align-left">Update Chrome. Check <strong>Settings &gt; Accessibility &gt; Captions</strong>. Language support varies.</td>
+</tr>
+<tr>
+<td class="align-left">Captions lag or drop words</td>
+<td class="align-left">Close heavy tabs, use a wired microphone, and avoid overlapping speech.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="official-sources">Official sources</h2>
+<ul>
+<li><a href="https://help.gnome.org/orca/">Orca Screen Reader</a>
+</li>
+<li><a href="https://help.gnome.org/orca/commands.html">Orca commands</a>
+</li>
+<li><a href="https://help.gnome.org/gnome-help/a11y-screen-reader.html">GNOME: Read screen aloud</a>
+</li>
+<li><a href="https://help.gnome.org/gnome-help/a11y.html">GNOME accessibility</a>
+</li>
+<li><a href="https://orca.gnome.org/">Orca project site</a>
+</li>
+<li><a href="https://discourse.ubuntu.com/t/introducing-myna-speech-to-text-for-ubuntu-desktop/84251">Introducing Myna: speech to text for Ubuntu Desktop</a>
+</li>
+<li><a href="https://github.com/mkiol/dsnote">Speech Note</a>
+</li>
+<li><a href="https://handy.computer/">Handy</a>
+</li>
+<li><a href="https://github.com/ideasman42/nerd-dictation">nerd-dictation</a>
+</li>
+<li><a href="https://github.com/VocaHQ/vocalinux">Vocalinux</a>
+</li>
+<li><a href="https://support.google.com/chrome/answer/10538231?hl=en">Chrome Live Caption</a>
+</li>
+</ul>
+<p>Next: <a href="05-ios.html">iOS and iPadOS</a> or the <a href="11-privacy-and-safety.html">privacy and safety</a> chapter.</p>
+<nav class="page-nav" aria-label="Chapter navigation">
+<a class="page-nav-link page-nav-prev" href="03-macos.html"><span>Previous chapter</span><strong>macOS</strong></a>
+<a class="page-nav-link page-nav-next" href="05-ios.html"><span>Next chapter</span><strong>iPhone and iPad</strong></a>
+</nav>
+<p class="print-row"><button type="button" class="print-button" data-print>Print this page</button></p>
+</article>
+  </main>
+<aside class="toc" aria-label="On this page">
+<p class="toc-title">On this page</p>
+<ol class="toc-list">
+<li class="toc-h2"><a href="#what-is-built-in">What is built in</a></li>
+<li class="toc-h2"><a href="#orca-the-built-in-screen-reader">Orca: the built-in screen reader</a></li>
+<li class="toc-h3"><a href="#install-orca-if-it-is-missing">Install Orca if it is missing</a></li>
+<li class="toc-h3"><a href="#turn-orca-on-and-off">Turn Orca on and off</a></li>
+<li class="toc-h3"><a href="#commands-worth-memorizing-first">Commands worth memorizing first</a></li>
+<li class="toc-h3"><a href="#learn-mode">Learn Mode</a></li>
+<li class="toc-h3"><a href="#flat-review">Flat review</a></li>
+<li class="toc-h3"><a href="#practice-drill">Practice drill</a></li>
+<li class="toc-h2"><a href="#the-linux-dictation-gap">The Linux dictation gap</a></li>
+<li class="toc-h3"><a href="#wayland-and-x11-matter">Wayland and X11 matter</a></li>
+<li class="toc-h3"><a href="#a-pragmatic-dictation-workflow">A pragmatic dictation workflow</a></li>
+<li class="toc-h2"><a href="#live-captions-on-linux">Live captions on Linux</a></li>
+<li class="toc-h3"><a href="#chrome-live-caption">Chrome Live Caption</a></li>
+<li class="toc-h3"><a href="#browser-and-app-captions">Browser and app captions</a></li>
+<li class="toc-h3"><a href="#use-a-phone-as-a-caption-device">Use a phone as a caption device</a></li>
+<li class="toc-h3"><a href="#local-transcription-tools">Local transcription tools</a></li>
+<li class="toc-h2"><a href="#accessibility-settings-in-gnome">Accessibility settings in GNOME</a></li>
+<li class="toc-h2"><a href="#a-30-minute-linux-setup">A 30-minute Linux setup</a></li>
+<li class="toc-h2"><a href="#if-this-does-not-work">If this does not work</a></li>
+<li class="toc-h2"><a href="#official-sources">Official sources</a></li>
+</ol>
+<p class="toc-top"><a href="#main">Back to top</a></p>
+</aside>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Free Screen Reader and Dictation Guide</strong> &middot; A free, open educational guide. No trackers, no analytics, no external fonts.</p>
+    <p><a href="index.html">Home</a> &middot; <a href="12-official-links.html">Official links</a> &middot; <a href="11-privacy-and-safety.html">Privacy</a> &middot; <a href="13-glossary.html">Glossary</a></p>
+    <p class="credit">Created by Asdale Dynamics, LLC. Licensed under the MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>

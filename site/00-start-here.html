@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start here: free tools you already own · Free Screen Reader and Dictation Guide</title>
+<meta name="description" content="Your phone and computer almost certainly include a screen reader, a way to type with your voice, and a way to put live speech into text. You do not need a...">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0f6b62">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">Aa</span>
+      <span class="brand-text"><strong>Free accessibility guide</strong><span>Screen readers &middot; dictation &middot; captions</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar">Chapters</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Chapters">
+    <label class="search-label" for="chapter-search">Filter chapters</label>
+    <input id="chapter-search" class="chapter-search" type="search" placeholder="Try &ldquo;captions&rdquo; or &ldquo;Windows&rdquo;" autocomplete="off">
+    <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+    <ol class="chapter-list">
+<li><a class="chapter-link" href="00-start-here.html" aria-current="page"><span class="chapter-number">01</span><span>Start here</span></a></li>
+<li><a class="chapter-link" href="01-how-assistive-tech-works.html"><span class="chapter-number">02</span><span>How it works</span></a></li>
+<li><a class="chapter-link" href="02-windows.html"><span class="chapter-number">03</span><span>Windows</span></a></li>
+<li><a class="chapter-link" href="03-macos.html"><span class="chapter-number">04</span><span>macOS</span></a></li>
+<li><a class="chapter-link" href="04-linux.html"><span class="chapter-number">05</span><span>Linux</span></a></li>
+<li><a class="chapter-link" href="05-ios.html"><span class="chapter-number">06</span><span>iPhone and iPad</span></a></li>
+<li><a class="chapter-link" href="06-android.html"><span class="chapter-number">07</span><span>Android</span></a></li>
+<li><a class="chapter-link" href="07-dictation-playbook.html"><span class="chapter-number">08</span><span>Dictation playbook</span></a></li>
+<li><a class="chapter-link" href="08-live-captions-playbook.html"><span class="chapter-number">09</span><span>Captions playbook</span></a></li>
+<li><a class="chapter-link" href="09-setup-checklists.html"><span class="chapter-number">10</span><span>Setup checklists</span></a></li>
+<li><a class="chapter-link" href="10-troubleshooting.html"><span class="chapter-number">11</span><span>Troubleshooting</span></a></li>
+<li><a class="chapter-link" href="11-privacy-and-safety.html"><span class="chapter-number">12</span><span>Privacy and safety</span></a></li>
+<li><a class="chapter-link" href="12-official-links.html"><span class="chapter-number">13</span><span>Official links</span></a></li>
+<li><a class="chapter-link" href="13-glossary.html"><span class="chapter-number">14</span><span>Glossary</span></a></li>
+    </ol>
+    <p class="sidebar-note"><a href="index.html">Guide home</a> &middot; <a href="09-setup-checklists.html">Checklists</a></p>
+  </nav>
+  <main id="main" class="content">
+<article class="prose">
+<p class="page-kicker">Chapter 01 &middot; Orientation</p>
+<h1 id="start-here-free-tools-you-already-own">Start here: free tools you already own</h1>
+<p>Your phone and computer almost certainly include a screen reader, a way to type with your voice, and a way to put live speech into text. You do not need a subscription, a special app store purchase, or a new device to begin.</p>
+<p>This manual is a calm, practical guide to those built-in tools on Windows, macOS, Linux, iOS, and Android. It explains what each feature is for, how to turn it on, how to test it, and where the official instructions live. It also names the gaps honestly. Linux, for example, has an excellent built-in screen reader but no universal built-in dictation or live-caption feature in the same sense as Windows and macOS.</p>
+<p>The goal is not to become an accessibility engineer overnight. The goal is to get one useful thing working today, then add the next thing when you need it.</p>
+<h2 id="who-this-is-for">Who this is for</h2>
+<ul>
+<li>Beginners who want plain-English steps, not jargon.
+</li>
+<li>Authors, small-business owners, and solo operators who want to work with less typing or less screen strain.
+</li>
+<li>Healthcare workers, teachers, and students who need to follow speech or capture notes accessibly, within privacy rules.
+</li>
+<li>Anyone who is temporarily injured, fatigued, neurodivergent, in a noisy place, or simply curious.
+</li>
+<li>People helping a family member, client, or employee set up a device.
+</li>
+</ul>
+<p>No prior accessibility knowledge is assumed. You can read straight through, or jump to your device.</p>
+<h2 id="what-free-and-built-in-mean-here">What "free" and "built-in" mean here</h2>
+<p><strong>Built-in</strong> means the feature ships with the operating system and does not require a separate purchase. It may still need a one-time language download and an internet connection during setup.</p>
+<p><strong>Free</strong> means there is no subscription for the core feature. Some optional cloud services, premium voices, or third-party apps cost money, and this manual says so when relevant.</p>
+<p><strong>Local-first</strong> means the feature is designed to process speech or text on your device. That is better for privacy, but it is not magic: check the vendor's current privacy documentation, because features and defaults change.</p>
+<blockquote><p>Accessibility features are tools, not medical devices. Do not rely on captions or speech recognition in an emergency, for navigation, or for medical decisions. See <a href="11-privacy-and-safety.html">Privacy and safety</a>.</p></blockquote>
+<h2 id="the-three-tools-in-one-table">The three tools, in one table</h2>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">Tool</th>
+<th scope="col" class="align-left">What it does</th>
+<th scope="col" class="align-left">Best first use</th>
+<th scope="col" class="align-left">Main limitation</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Screen reader</td>
+<td class="align-left">Reads the screen aloud and lets you navigate by keyboard or touch</td>
+<td class="align-left">Learning the layout of a new device, or working without sight</td>
+<td class="align-left">Needs well-built apps; some visual content has no text equivalent</td>
+</tr>
+<tr>
+<td class="align-left">Voice dictation</td>
+<td class="align-left">Turns your speech into typed text</td>
+<td class="align-left">Writing an email, note, or message with less typing</td>
+<td class="align-left">Punctuation and names need proofreading</td>
+</tr>
+<tr>
+<td class="align-left">Live captions</td>
+<td class="align-left">Turns speech or audio into on-screen text in real time</td>
+<td class="align-left">Following a video, call, class, or in-person conversation</td>
+<td class="align-left">Accuracy varies with microphone, noise, language, and accent</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>These tools overlap, but they are not interchangeable. A screen reader is for navigating and understanding an interface. Dictation is for producing text. Captions are for following speech. Voice control is a fourth category: it clicks and swipes for you.</p>
+<h2 id="choose-your-starting-point">Choose your starting point</h2>
+<div class="table-wrap" role="region" aria-label="Table" tabindex="0">
+<table>
+<thead><tr>
+<th scope="col" class="align-left">If you want to...</th>
+<th scope="col" class="align-left">Start with</th>
+<th scope="col" class="align-left">Then read</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="align-left">Hear Windows read the screen</td>
+<td class="align-left">Narrator</td>
+<td class="align-left"><a href="02-windows.html">Windows</a></td>
+</tr>
+<tr>
+<td class="align-left">Type on Windows without the keyboard</td>
+<td class="align-left">Voice typing or Voice access</td>
+<td class="align-left"><a href="02-windows.html">Windows</a></td>
+</tr>
+<tr>
+<td class="align-left">Follow audio on Windows</td>
+<td class="align-left">Live captions</td>
+<td class="align-left"><a href="02-windows.html">Windows</a></td>
+</tr>
+<tr>
+<td class="align-left">Hear a Mac read the screen</td>
+<td class="align-left">VoiceOver</td>
+<td class="align-left"><a href="03-macos.html">macOS</a></td>
+</tr>
+<tr>
+<td class="align-left">Type on a Mac without the keyboard</td>
+<td class="align-left">Dictation or Voice Control</td>
+<td class="align-left"><a href="03-macos.html">macOS</a></td>
+</tr>
+<tr>
+<td class="align-left">Follow audio on a Mac</td>
+<td class="align-left">Live Captions</td>
+<td class="align-left"><a href="03-macos.html">macOS</a></td>
+</tr>
+<tr>
+<td class="align-left">Use Linux without sight</td>
+<td class="align-left">Orca</td>
+<td class="align-left"><a href="04-linux.html">Linux</a></td>
+</tr>
+<tr>
+<td class="align-left">Dictate on Linux</td>
+<td class="align-left">A local-first app such as Speech Note or Handy</td>
+<td class="align-left"><a href="04-linux.html">Linux</a></td>
+</tr>
+<tr>
+<td class="align-left">Hear an iPhone or iPad</td>
+<td class="align-left">VoiceOver</td>
+<td class="align-left"><a href="05-ios.html">iOS and iPadOS</a></td>
+</tr>
+<tr>
+<td class="align-left">Type on an iPhone or iPad</td>
+<td class="align-left">Dictation</td>
+<td class="align-left"><a href="05-ios.html">iOS and iPadOS</a></td>
+</tr>
+<tr>
+<td class="align-left">Follow speech on an iPhone</td>
+<td class="align-left">Live Captions</td>
+<td class="align-left"><a href="05-ios.html">iOS and iPadOS</a></td>
+</tr>
+<tr>
+<td class="align-left">Hear an Android phone</td>
+<td class="align-left">TalkBack</td>
+<td class="align-left"><a href="06-android.html">Android</a></td>
+</tr>
+<tr>
+<td class="align-left">Type on Android</td>
+<td class="align-left">Gboard voice typing</td>
+<td class="align-left"><a href="06-android.html">Android</a></td>
+</tr>
+<tr>
+<td class="align-left">Follow audio on Android</td>
+<td class="align-left">Live Caption or Live Transcribe</td>
+<td class="align-left"><a href="06-android.html">Android</a></td>
+</tr>
+<tr>
+<td class="align-left">Get better dictation results</td>
+<td class="align-left">The dictation playbook</td>
+<td class="align-left"><a href="07-dictation-playbook.html">Dictation playbook</a></td>
+</tr>
+<tr>
+<td class="align-left">Get better captions</td>
+<td class="align-left">The captions playbook</td>
+<td class="align-left"><a href="08-live-captions-playbook.html">Live captions playbook</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="your-first-15-minutes">Your first 15 minutes</h2>
+<p>Pick one device and one task. Do not turn on every feature at once.</p>
+<ol>
+<li><strong>Make sure sound works.</strong> Play a short video or ask your device to read a notification. If you hear nothing, fix volume, output device, and mute before changing accessibility settings.
+</li>
+<li><strong>Turn on one feature.</strong> Use the chapter for your device. Prefer the keyboard shortcut or Settings path listed there.
+</li>
+<li><strong>Run the built-in practice.</strong> Narrator, VoiceOver, TalkBack, and Orca all have tutorials, practice areas, or learn modes. Use them for five minutes. Mistakes are free.
+</li>
+<li><strong>Test with real content.</strong> Open a familiar email, web page, or note. Try to read it, or dictate one sentence into it.
+</li>
+<li><strong>Write down what worked.</strong> Note the shortcut, voice, and settings you chose. A small card beside the device is more useful than a perfect setup you cannot remember.
+</li>
+<li><strong>Stop.</strong> Accessibility setups are personal. Add features only when a real task calls for them.
+</li>
+</ol>
+<h2 id="how-this-manual-is-organized">How this manual is organized</h2>
+<ul>
+<li><strong>Device chapters</strong> give you setup, shortcuts, a practice drill, and a short troubleshooting list.
+</li>
+<li><strong>Playbooks</strong> go deeper on dictation and captions across all devices.
+</li>
+<li><strong>Checklists</strong> are printable and designed to be used away from the screen.
+</li>
+<li><strong>Official links</strong> point to the vendor documentation rather than relying on this manual forever.
+</li>
+<li><strong>Glossary</strong> explains terms in plain English.
+</li>
+</ul>
+<p>Every chapter ends with a "If this does not work" section and links to the official source. Features change. When this manual and the vendor's page disagree, trust the vendor's current page and use this manual for the workflow.</p>
+<h2 id="a-note-on-language-and-labels">A note on language and labels</h2>
+<p>Menu names differ by version, language, and manufacturer. Windows 11, macOS, iOS, and Android all rename things over time. If you cannot find an option, search inside Settings for the feature name. On Android and Windows, the Settings search box is often faster than hunting through menus.</p>
+<p>Keyboard shortcuts use this notation:</p>
+<ul>
+<li><strong>Win</strong> means the Windows logo key.
+</li>
+<li><strong>Cmd</strong> means the Command key on a Mac.
+</li>
+<li><strong>VO</strong> means the VoiceOver modifier: Control and Option together, or Caps Lock if you chose that.
+</li>
+<li><strong>Narrator</strong> means the Narrator key: Caps Lock or Insert by default.
+</li>
+<li><strong>Orca</strong> means the Orca modifier: Insert by default on many systems.
+</li>
+</ul>
+<h2 id="what-this-manual-will-not-do">What this manual will not do</h2>
+<ul>
+<li>It will not promise perfect transcription. Speech recognition makes mistakes, especially with names, accents, medication terms, and noisy rooms.
+</li>
+<li>It will not tell you to record other people without consent. Captioning a call or a clinic conversation has privacy and legal implications.
+</li>
+<li>It will not replace a qualified accessibility trainer, occupational therapist, or assistive-technology specialist.
+</li>
+<li>It will not give medical, legal, or financial advice.
+</li>
+</ul>
+<p>If you need a human, ask your device vendor's accessibility support team. Microsoft, Apple, Google, and GNOME all publish contact routes. Links are in <a href="12-official-links.html">Official links</a>.</p>
+<h2 id="next-step">Next step</h2>
+<p>Choose your device:</p>
+<ul>
+<li><a href="02-windows.html">Windows</a>
+</li>
+<li><a href="03-macos.html">macOS</a>
+</li>
+<li><a href="04-linux.html">Linux</a>
+</li>
+<li><a href="05-ios.html">iOS and iPadOS</a>
+</li>
+<li><a href="06-android.html">Android</a>
+</li>
+</ul>
+<p>Or start with the short explainer on <a href="01-how-assistive-tech-works.html">how assistive technology works</a>.</p>
+<nav class="page-nav" aria-label="Chapter navigation">
+<a class="page-nav-link page-nav-next" href="01-how-assistive-tech-works.html"><span>Next chapter</span><strong>How it works</strong></a>
+</nav>
+<p class="print-row"><button type="button" class="print-button" data-print>Print this page</button></p>
+</article>
+  </main>
+<aside class="toc" aria-label="On this page">
+<p class="toc-title">On this page</p>
+<ol class="toc-list">
+<li class="toc-h2"><a href="#who-this-is-for">Who this is for</a></li>
+<li class="toc-h2"><a href="#what-free-and-built-in-mean-here">What &quot;free&quot; and &quot;built-in&quot; mean here</a></li>
+<li class="toc-h2"><a href="#the-three-tools-in-one-table">The three tools, in one table</a></li>
+<li class="toc-h2"><a href="#choose-your-starting-point">Choose your starting point</a></li>
+<li class="toc-h2"><a href="#your-first-15-minutes">Your first 15 minutes</a></li>
+<li class="toc-h2"><a href="#how-this-manual-is-organized">How this manual is organized</a></li>
+<li class="toc-h2"><a href="#a-note-on-language-and-labels">A note on language and labels</a></li>
+<li class="toc-h2"><a href="#what-this-manual-will-not-do">What this manual will not do</a></li>
+<li class="toc-h2"><a href="#next-step">Next step</a></li>
+</ol>
+<p class="toc-top"><a href="#main">Back to top</a></p>
+</aside>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Free Screen Reader and Dictation Guide</strong> &middot; A free, open educational guide. No trackers, no analytics, no external fonts.</p>
+    <p><a href="index.html">Home</a> &middot; <a href="12-official-links.html">Official links</a> &middot; <a href="11-privacy-and-safety.html">Privacy</a> &middot; <a href="13-glossary.html">Glossary</a></p>
+    <p class="credit">Created by Asdale Dynamics, LLC. Licensed under the MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>
